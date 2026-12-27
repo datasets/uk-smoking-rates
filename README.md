@@ -3,10 +3,11 @@ In 1974, 46% of British adults smoked, and just over half of men did. By 2025 it
 ## What stands out
 
 - **Vaping has overtaken smoking.** In 2025 about 10% of people aged 16 and over vaped and 9% smoked. [The Office for National Statistics says](https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2025) vaping moved ahead for the first time in 2024.
+- **One in six people aged 25 to 34 vapes,** more than in any other age group.
 - **Three in four people who ever smoked regularly have quit.** In 1974 it was about one in four.
 - **Smoking used to be a man's habit.** In 1974, 51% of men and 41% of women smoked. Now it is 10% and 8%.
 - **Those who still smoke, smoke less.** The average smoker gets through 10 cigarettes a day, down from 16 in 1974.
-- **Smoking among 16 to 24s has more than halved in ten years,** from 24% to 11%. People aged 60 and over have been the least likely to smoke in every survey since 1974.
+- **Smoking among 16 to 24s has more than halved in ten years,** from 24% to 11%. It touched 8% in 2023 and 2024, then ticked back up. People aged 60 and over have been the least likely to smoke in every survey since 1974.
 
 ## Data
 
