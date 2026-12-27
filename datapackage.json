@@ -1,0 +1,776 @@
+{
+  "name": "uk-smoking-rates",
+  "title": "Smoking Rates in Britain by Age and Sex",
+  "description": "Nearly half of British adults smoked in 1974. Now about one in eleven do, and slightly more vape. Smoking, quitting, vaping and cigarettes a day in Great Britain, by age and sex.",
+  "keywords": [
+    "uk smoking rates",
+    "smoking statistics uk",
+    "how many people smoke in the uk",
+    "vaping statistics uk",
+    "smoking by age",
+    "percentage of smokers in uk",
+    "how many people have quit smoking"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office for National Statistics: Smoking behaviours and e-cigarette use in England and Great Britain",
+      "path": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/drugusealcoholandsmoking/datasets/adultsmokinghabitsingreatbritain"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "maxLagDays": 550,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "smoking": {
+          "key": [
+            "area",
+            "year",
+            "sex",
+            "age"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "vaping": {
+          "key": [
+            "area",
+            "year",
+            "sex",
+            "age"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        },
+        "smoking-and-vaping": {
+          "key": [
+            "habit",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "smoking",
+      "path": "data/smoking.csv",
+      "title": "Smoking, quitting and cigarettes a day, by age and sex",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area",
+          "year",
+          "sex",
+          "age"
+        ],
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Great Britain, or England (from 2000)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year."
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "All, Men or Women."
+          },
+          {
+            "name": "age",
+            "type": "string",
+            "description": "Age group. 16 and over is everyone."
+          },
+          {
+            "name": "smoke_percent",
+            "type": "number",
+            "description": "Share who smoke cigarettes, even occasionally, percent."
+          },
+          {
+            "name": "smoke_percent_low",
+            "type": "number",
+            "description": "Lower end of the 95% confidence interval. Blank before 2000."
+          },
+          {
+            "name": "smoke_percent_high",
+            "type": "number",
+            "description": "Upper end of the 95% confidence interval. Blank before 2000."
+          },
+          {
+            "name": "never_smoked_percent",
+            "type": "number",
+            "description": "Share who have never smoked regularly, percent."
+          },
+          {
+            "name": "quit_percent",
+            "type": "number",
+            "description": "Of those who have ever smoked regularly, the share who have stopped, percent."
+          },
+          {
+            "name": "quit_percent_unreliable",
+            "type": "boolean",
+            "description": "True where ONS marks the quit share unreliable because the sample is small."
+          },
+          {
+            "name": "cigarettes_a_day",
+            "type": "number",
+            "description": "Average cigarettes a day per smoker."
+          },
+          {
+            "name": "cigarettes_a_day_unreliable",
+            "type": "boolean",
+            "description": "True where ONS marks cigarettes a day unreliable because the sample is small."
+          },
+          {
+            "name": "cigarettes_method",
+            "type": "string",
+            "description": "How cigarettes a day was found: survey, adjusted (2018 and 2019, when the question changed) or modelled (2020 and 2021, when it wasn't asked)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "vaping",
+      "path": "data/vaping.csv",
+      "title": "People who vape, by age and sex",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area",
+          "year",
+          "sex",
+          "age"
+        ],
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Great Britain, or England (from 2000)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year."
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "All, Men or Women."
+          },
+          {
+            "name": "age",
+            "type": "string",
+            "description": "Age group. 16 and over is everyone."
+          },
+          {
+            "name": "vape_percent",
+            "type": "number",
+            "description": "Share who use e-cigarettes now, daily or occasionally, percent."
+          },
+          {
+            "name": "vape_percent_low",
+            "type": "number",
+            "description": "Lower end of the 95% confidence interval."
+          },
+          {
+            "name": "vape_percent_high",
+            "type": "number",
+            "description": "Upper end of the 95% confidence interval."
+          }
+        ]
+      }
+    },
+    {
+      "name": "smoking-and-vaping",
+      "path": "data/smoking-and-vaping.csv",
+      "title": "Adults who smoke and adults who vape, Great Britain",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "habit",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "habit",
+            "type": "string",
+            "description": "Smoke or Vape. Some people do both."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Survey year."
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Share of people aged 16 and over, percent."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "smoke-vape",
+      "title": "Nearly half of British adults smoked in 1974. Now slightly more vape than smoke",
+      "description": "Share of people aged 16 and over in Great Britain who smoke cigarettes, 1974 to 2025, and who vape, since 2014. Smoking fell from 46% to 9%. Vaping rose from 4% to 10%. Some people do both.",
+      "resources": [
+        "smoking-and-vaping"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "true && isValid(datum.percent) && datum.percent !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.percent)",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.habit == 'Vape'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.4,
+              "color": "#8b929d"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1974,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Percent of adults",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    50
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "habit",
+                  "type": "nominal",
+                  "title": "Habit"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Percent of adults",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.habit == 'Smoke'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.8,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1974,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Percent of adults",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    50
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "habit",
+                  "type": "nominal",
+                  "title": "Habit"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Percent of adults",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.habit == 'Vape' && datum.yr == datum.last"
+              },
+              {
+                "calculate": "'Vape'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": -7,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1974,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Percent of adults",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    50
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.habit == 'Smoke' && datum.yr == datum.last"
+              },
+              {
+                "calculate": "'Smoke'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": 8,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1974,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Percent of adults",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    50
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ages",
+      "title": "Smoking among 16 to 24s has more than halved in ten years",
+      "description": "Share of each age group in Great Britain who smoke cigarettes, 1974 to 2025. Among 16 to 24s it fell from 24% in 2015 to 11% in 2025. People aged 60 and over have been the least likely to smoke in every survey, and are now at 6%.",
+      "resources": [
+        "smoking"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.area == 'Great Britain' && datum.sex == 'All' && (datum.age == '16 to 24' || datum.age == '60 and over') && isValid(datum.smoke_percent) && datum.smoke_percent !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.smoke_percent)",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.age == '60 and over'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.4,
+              "color": "#8b929d"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1974,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Percent who smoke",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    50
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "age",
+                  "type": "nominal",
+                  "title": "Age"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Percent who smoke",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.age == '16 to 24'"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.8,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1974,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Percent who smoke",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    50
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "age",
+                  "type": "nominal",
+                  "title": "Age"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Percent who smoke",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.age == '60 and over' && datum.yr == datum.last"
+              },
+              {
+                "calculate": "'60 and over'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": 0,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1974,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Percent who smoke",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    50
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.age == '16 to 24' && datum.yr == datum.last"
+              },
+              {
+                "calculate": "'16 to 24'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": 0,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 5,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1974,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Percent who smoke",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    50
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

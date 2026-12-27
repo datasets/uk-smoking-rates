@@ -1,0 +1,1171 @@
+area,year,sex,age,smoke_percent,smoke_percent_low,smoke_percent_high,never_smoked_percent,quit_percent,quit_percent_unreliable,cigarettes_a_day,cigarettes_a_day_unreliable,cigarettes_method
+Great Britain,1974,All,16 and over,45.6,,,37.4,26.7,false,16.2,false,survey
+Great Britain,1974,All,16 to 24,44.3,,,45.8,13.4,false,15.6,false,survey
+Great Britain,1974,All,25 to 34,50.9,,,34.5,21.8,false,17.7,false,survey
+Great Britain,1974,All,35 to 49,52,,,32.8,22.3,false,17.6,false,survey
+Great Britain,1974,All,50 to 59,50.4,,,28.2,29.4,false,15.9,false,survey
+Great Britain,1974,All,60 and over,33.3,,,45,39.2,false,12.7,false,survey
+Great Britain,1974,Men,16 and over,51.4,,,24.4,31.5,false,18.4,false,survey
+Great Britain,1974,Men,16 to 24,47.4,,,42.6,12.8,false,17.8,false,survey
+Great Britain,1974,Men,25 to 34,55.1,,,27.1,23.8,false,19.8,false,survey
+Great Britain,1974,Men,35 to 49,55.3,,,24,26.8,false,20.1,false,survey
+Great Britain,1974,Men,50 to 59,52.8,,,16.5,36.2,false,18.5,false,survey
+Great Britain,1974,Men,60 and over,44.5,,,18.4,45.1,false,14.8,false,survey
+Great Britain,1974,Women,16 and over,40.7,,,48.5,20.7,false,13.7,false,survey
+Great Britain,1974,Women,16 to 24,41.3,,,48.8,14,false,13.2,false,survey
+Great Britain,1974,Women,25 to 34,46.9,,,41.5,19.3,false,15.5,false,survey
+Great Britain,1974,Women,35 to 49,49,,,40.9,16.9,false,14.9,false,survey
+Great Britain,1974,Women,50 to 59,48.2,,,38.5,21.2,false,13.3,false,survey
+Great Britain,1974,Women,60 and over,25.5,,,63.4,30,false,10.1,false,survey
+Great Britain,1976,All,16 and over,41.8,,,39.1,31,false,16.8,false,survey
+Great Britain,1976,All,16 to 24,41.5,,,50.9,15.2,false,16.8,false,survey
+Great Britain,1976,All,25 to 34,45.4,,,38.7,25.6,false,17.9,false,survey
+Great Britain,1976,All,35 to 49,47.8,,,33.1,28,false,18.4,false,survey
+Great Britain,1976,All,50 to 59,47.8,,,29.2,32.1,false,16.9,false,survey
+Great Britain,1976,All,60 and over,30.5,,,43.9,45.3,false,13.5,false,survey
+Great Britain,1976,Men,16 and over,46.2,,,26.8,36.5,false,18.8,false,survey
+Great Britain,1976,Men,16 to 24,42.8,,,49.2,15.4,false,18.3,false,survey
+Great Britain,1976,Men,25 to 34,48.2,,,32.2,28.7,false,20,false,survey
+Great Britain,1976,Men,35 to 49,50.5,,,22.7,34.1,false,20.4,false,survey
+Great Britain,1976,Men,50 to 59,49.9,,,17.7,39,false,18.9,false,survey
+Great Britain,1976,Men,60 and over,39.8,,,17.5,51.3,false,15.7,false,survey
+Great Britain,1976,Women,16 and over,38,,,49.7,24.1,false,14.8,false,survey
+Great Britain,1976,Women,16 to 24,40.2,,,52.6,14.9,false,15.2,false,survey
+Great Britain,1976,Women,25 to 34,42.9,,,44.6,22.2,false,15.9,false,survey
+Great Britain,1976,Women,35 to 49,45.3,,,43,20.2,false,16.2,false,survey
+Great Britain,1976,Women,50 to 59,46,,,39.4,24,false,15,false,survey
+Great Britain,1976,Women,60 and over,24,,,62.3,36.1,false,11,false,survey
+Great Britain,1978,All,16 and over,40.2,,,39.9,33,false,16.4,false,survey
+Great Britain,1978,All,16 to 24,39.1,,,54.2,14.5,false,14.9,false,survey
+Great Britain,1978,All,25 to 34,45.3,,,38.8,26,false,17.7,false,survey
+Great Britain,1978,All,35 to 49,45.3,,,35.3,30.1,false,17.8,false,survey
+Great Britain,1978,All,50 to 59,44.9,,,28.9,36.8,false,17.2,false,survey
+Great Britain,1978,All,60 and over,29.9,,,42.9,47.6,false,13.3,false,survey
+Great Britain,1978,Men,16 and over,44.5,,,28.7,37.5,false,18.2,false,survey
+Great Britain,1978,Men,16 to 24,40.1,,,53.2,14.3,false,16.1,false,survey
+Great Britain,1978,Men,25 to 34,48.4,,,33.5,27.2,false,19.2,false,survey
+Great Britain,1978,Men,35 to 49,48,,,25.9,35.2,false,19.9,false,survey
+Great Britain,1978,Men,50 to 59,47.7,,,17,42.4,false,19.8,false,survey
+Great Britain,1978,Men,60 and over,38.3,,,18.5,52.9,false,15,false,survey
+Great Britain,1978,Women,16 and over,36.6,,,49.5,27.5,false,14.5,false,survey
+Great Britain,1978,Women,16 to 24,38.2,,,55.2,14.7,false,13.8,false,survey
+Great Britain,1978,Women,25 to 34,42.4,,,43.7,24.7,false,16.2,false,survey
+Great Britain,1978,Women,35 to 49,42.7,,,44,23.8,false,15.6,false,survey
+Great Britain,1978,Women,50 to 59,42.3,,,39.7,29.8,false,14.5,false,survey
+Great Britain,1978,Women,60 and over,24,,,59.9,40.1,false,11.4,false,survey
+Great Britain,1980,All,16 and over,39.4,,,40.1,34.2,false,16.3,false,survey
+Great Britain,1980,All,16 to 24,37.4,,,55.9,15.2,false,14.5,false,survey
+Great Britain,1980,All,25 to 34,45.6,,,38.9,25.3,false,17.7,false,survey
+Great Britain,1980,All,35 to 49,43.9,,,36.1,31.2,false,18.4,false,survey
+Great Britain,1980,All,50 to 59,45.1,,,29.2,36.1,false,16.9,false,survey
+Great Britain,1980,All,60 and over,28.8,,,41.1,51,false,12.8,false,survey
+Great Britain,1980,Men,16 and over,42.4,,,30.1,39.3,false,18,false,survey
+Great Britain,1980,Men,16 to 24,38.3,,,55,14.8,false,15.4,false,survey
+Great Britain,1980,Men,25 to 34,47.3,,,34.4,27.8,false,19.4,false,survey
+Great Britain,1980,Men,35 to 49,45.4,,,27.4,37.4,false,20.1,false,survey
+Great Britain,1980,Men,50 to 59,46.7,,,17.8,43.1,false,18.9,false,survey
+Great Britain,1980,Men,60 and over,35.6,,,19.1,56,false,14.8,false,survey
+Great Britain,1980,Women,16 and over,36.8,,,48.9,28.1,false,14.6,false,survey
+Great Britain,1980,Women,16 to 24,36.5,,,56.8,15.5,false,13.5,false,survey
+Great Britain,1980,Women,25 to 34,44,,,43,22.7,false,16,false,survey
+Great Britain,1980,Women,35 to 49,42.6,,,44.3,23.5,false,16.7,false,survey
+Great Britain,1980,Women,50 to 59,43.8,,,39.2,27.9,false,15.1,false,survey
+Great Britain,1980,Women,60 and over,24,,,56.9,44.2,false,10.6,false,survey
+Great Britain,1982,All,16 and over,35.3,,,42.2,38.8,false,16.6,false,survey
+Great Britain,1982,All,16 to 24,35.4,,,57.6,16.4,false,14.6,false,survey
+Great Britain,1982,All,25 to 34,38.4,,,44,31.3,false,17.6,false,survey
+Great Britain,1982,All,35 to 49,38.9,,,37.8,37.4,false,18.7,false,survey
+Great Britain,1982,All,50 to 59,40.7,,,30.9,41,false,17.3,false,survey
+Great Britain,1982,All,60 and over,27.2,,,41.7,53.4,false,14.1,false,survey
+Great Britain,1982,Men,16 and over,37.8,,,32.1,44.2,false,18.1,false,survey
+Great Britain,1982,Men,16 to 24,35.8,,,57.5,15.6,false,15.4,false,survey
+Great Britain,1982,Men,25 to 34,40.2,,,39.3,33.6,false,18.5,false,survey
+Great Britain,1982,Men,35 to 49,40.2,,,27.9,44.3,false,20.7,false,survey
+Great Britain,1982,Men,50 to 59,41.6,,,19.8,48,false,19.2,false,survey
+Great Britain,1982,Men,60 and over,32.8,,,20.3,58.8,false,16.1,false,survey
+Great Britain,1982,Women,16 and over,33.1,,,51,32.3,false,15,false,survey
+Great Britain,1982,Women,16 to 24,35,,,57.6,17.2,false,13.8,false,survey
+Great Britain,1982,Women,25 to 34,36.8,,,48.2,28.8,false,16.8,false,survey
+Great Britain,1982,Women,35 to 49,37.8,,,47,28.6,false,16.8,false,survey
+Great Britain,1982,Women,50 to 59,39.9,,,40.9,32.6,false,15.5,false,survey
+Great Britain,1982,Women,60 and over,23.1,,,57,46.2,false,11.9,false,survey
+Great Britain,1984,All,16 and over,34,,,43,40.2,false,15.2,false,survey
+Great Britain,1984,All,16 to 24,34.7,,,58.3,16.7,false,13.4,false,survey
+Great Britain,1984,All,25 to 34,37.9,,,44.1,32,false,15.8,false,survey
+Great Britain,1984,All,35 to 49,37.1,,,39,39,false,17,false,survey
+Great Britain,1984,All,50 to 59,39.1,,,33.9,40.8,false,16,false,survey
+Great Britain,1984,All,60 and over,25.8,,,41,56.2,false,13.1,false,survey
+Great Britain,1984,Men,16 and over,36.3,,,33.9,45,false,16.6,false,survey
+Great Britain,1984,Men,16 to 24,35,,,58.5,15.7,false,14.3,false,survey
+Great Britain,1984,Men,25 to 34,40.3,,,39.2,33.5,false,16.4,false,survey
+Great Britain,1984,Men,35 to 49,38.6,,,30.5,44.4,false,18.7,false,survey
+Great Britain,1984,Men,50 to 59,39.4,,,23.8,48.3,false,18.1,false,survey
+Great Britain,1984,Men,60 and over,30.3,,,21.8,61.1,false,14.8,false,survey
+Great Britain,1984,Women,16 and over,32.1,,,50.8,34.7,false,13.8,false,survey
+Great Britain,1984,Women,16 to 24,34.5,,,58.1,17.7,false,12.5,false,survey
+Great Britain,1984,Women,25 to 34,35.8,,,48.5,30.4,false,15.1,false,survey
+Great Britain,1984,Women,35 to 49,35.8,,,46.7,32.8,false,15.3,false,survey
+Great Britain,1984,Women,50 to 59,38.9,,,43.2,31.6,false,14.1,false,survey
+Great Britain,1984,Women,60 and over,22.5,,,55,49.9,false,11.4,false,survey
+Great Britain,1986,All,16 and over,32.7,,,42.9,42.7,false,14.9,false,survey
+Great Britain,1986,All,16 to 24,35.3,,,56.4,18.8,false,12.7,false,survey
+Great Britain,1986,All,25 to 34,36.1,,,46,33.1,false,14.8,false,survey
+Great Britain,1986,All,35 to 49,35.7,,,38.1,42.3,false,17.3,false,survey
+Great Britain,1986,All,50 to 59,35.1,,,37.1,44.1,false,15.5,false,survey
+Great Britain,1986,All,60 and over,24.8,,,40.2,58.5,false,13.2,false,survey
+Great Britain,1986,Men,16 and over,34.6,,,33.6,47.8,false,16.2,false,survey
+Great Britain,1986,Men,16 to 24,36.1,,,55.5,18.7,false,13.9,false,survey
+Great Britain,1986,Men,25 to 34,36.9,,,43.3,34.8,false,15.5,false,survey
+Great Britain,1986,Men,35 to 49,37.4,,,30,46.5,false,18.8,false,survey
+Great Britain,1986,Men,50 to 59,35.2,,,26.5,52.1,false,17.1,false,survey
+Great Britain,1986,Men,60 and over,28.5,,,18.9,64.8,false,14.7,false,survey
+Great Britain,1986,Women,16 and over,31,,,50.9,36.8,false,13.7,false,survey
+Great Britain,1986,Women,16 to 24,34.6,,,57.2,19,false,11.4,false,survey
+Great Britain,1986,Women,25 to 34,35.3,,,48.5,31.5,false,14.2,false,survey
+Great Britain,1986,Women,35 to 49,34.1,,,45.7,37.2,false,15.8,false,survey
+Great Britain,1986,Women,50 to 59,35.1,,,46.9,33.9,false,14.1,false,survey
+Great Britain,1986,Women,60 and over,22.1,,,55.3,50.4,false,11.9,false,survey
+Great Britain,1988,All,16 and over,31.6,,,43.7,43.9,false,15.4,false,survey
+Great Britain,1988,All,16 to 24,33.2,,,59.9,16.9,false,13.2,false,survey
+Great Britain,1988,All,25 to 34,35.7,,,47.8,31.7,false,15.6,false,survey
+Great Britain,1988,All,35 to 49,35.9,,,38.2,41.9,false,17.6,false,survey
+Great Britain,1988,All,50 to 59,33,,,37.4,47.2,false,16.4,false,survey
+Great Britain,1988,All,60 and over,23.2,,,40.2,61.1,false,12.8,false,survey
+Great Britain,1988,Men,16 and over,32.9,,,35.2,49.2,false,16.9,false,survey
+Great Britain,1988,Men,16 to 24,33.2,,,59.8,17.3,false,14.1,false,survey
+Great Britain,1988,Men,25 to 34,36.9,,,45.7,32,false,16.8,false,survey
+Great Britain,1988,Men,35 to 49,37,,,31.7,45.8,false,19.3,false,survey
+Great Britain,1988,Men,50 to 59,32.5,,,26,56,false,18.7,false,survey
+Great Britain,1988,Men,60 and over,25.8,,,21.6,67.1,false,14.4,false,survey
+Great Britain,1988,Women,16 and over,30.4,,,51,37.9,false,13.9,false,survey
+Great Britain,1988,Women,16 to 24,33.3,,,60.1,16.6,false,12.5,false,survey
+Great Britain,1988,Women,25 to 34,34.6,,,49.6,31.4,false,14.5,false,survey
+Great Britain,1988,Women,35 to 49,34.9,,,44.4,37.3,false,15.9,false,survey
+Great Britain,1988,Women,50 to 59,33.6,,,47.7,35.8,false,14.5,false,survey
+Great Britain,1988,Women,60 and over,21.3,,,54.1,53.5,false,11.4,false,survey
+Great Britain,1990,All,16 and over,30,,,45.2,45.3,false,15.1,false,survey
+Great Britain,1990,All,16 to 24,34.6,,,58.6,16.4,false,13.2,false,survey
+Great Britain,1990,All,25 to 34,35.2,,,50.1,29.5,false,15.3,false,survey
+Great Britain,1990,All,35 to 49,33.5,,,41.1,43.1,false,16.9,false,survey
+Great Britain,1990,All,50 to 59,28.5,,,41,51.6,false,16,false,survey
+Great Britain,1990,All,60 and over,21.5,,,40.9,63.7,false,13.2,false,survey
+Great Britain,1990,Men,16 and over,31,,,37.4,50.5,false,16.6,false,survey
+Great Britain,1990,Men,16 to 24,33.2,,,60.3,16,false,14.3,false,survey
+Great Britain,1990,Men,25 to 34,36.3,,,48,30.1,false,16.2,false,survey
+Great Britain,1990,Men,35 to 49,34.3,,,33.8,48.2,false,19.1,false,survey
+Great Britain,1990,Men,50 to 59,27.8,,,30.6,59.9,false,17.2,false,survey
+Great Britain,1990,Men,60 and over,24.1,,,24.1,68.3,false,15,false,survey
+Great Britain,1990,Women,16 and over,29.1,,,51.9,39.5,false,13.7,false,survey
+Great Britain,1990,Women,16 to 24,35.7,,,57.1,16.6,false,12.3,false,survey
+Great Britain,1990,Women,25 to 34,34.1,,,52,28.9,false,14.5,false,survey
+Great Britain,1990,Women,35 to 49,32.8,,,47.6,37.5,false,15,false,survey
+Great Britain,1990,Women,50 to 59,29.2,,,50.6,40.9,false,15.1,false,survey
+Great Britain,1990,Women,60 and over,19.5,,,53.6,57.9,false,11.4,false,survey
+Great Britain,1992,All,16 and over,28.4,,,45.6,47.7,false,14.6,false,survey
+Great Britain,1992,All,16 to 24,33.5,,,59.2,17.7,false,11.9,false,survey
+Great Britain,1992,All,25 to 34,33.9,,,50.6,31.3,false,13.8,false,survey
+Great Britain,1992,All,35 to 49,30.7,,,43.9,45.4,false,17,false,survey
+Great Britain,1992,All,50 to 59,28.9,,,40.2,51.7,false,16.4,false,survey
+Great Britain,1992,All,60 and over,19.8,,,39.9,67.1,false,12.9,false,survey
+Great Britain,1992,Men,16 and over,29.4,,,38.4,52.3,false,15.7,false,survey
+Great Britain,1992,Men,16 to 24,34.8,,,58.2,16.5,false,12.3,false,survey
+Great Britain,1992,Men,25 to 34,34.3,,,49.6,31.9,false,14,false,survey
+Great Britain,1992,Men,35 to 49,31.9,,,38.6,48,false,18.4,false,survey
+Great Britain,1992,Men,50 to 59,28.2,,,30.6,59.3,false,18.3,false,survey
+Great Britain,1992,Men,60 and over,21,,,24,72.4,false,14.5,false,survey
+Great Britain,1992,Women,16 and over,27.6,,,51.8,42.7,false,13.6,false,survey
+Great Britain,1992,Women,16 to 24,32.3,,,60.2,18.8,false,11.5,false,survey
+Great Britain,1992,Women,25 to 34,33.7,,,51.4,30.8,false,13.6,false,survey
+Great Britain,1992,Women,35 to 49,29.5,,,48.6,42.5,false,15.7,false,survey
+Great Britain,1992,Women,50 to 59,29.4,,,49,42.3,false,14.8,false,survey
+Great Britain,1992,Women,60 and over,18.9,,,52.5,60.3,false,11.6,false,survey
+Great Britain,1994,All,16 and over,26.8,,,47.7,48.8,false,14.8,false,survey
+Great Britain,1994,All,16 to 24,34.2,,,58.3,17.9,false,11.9,false,survey
+Great Britain,1994,All,25 to 34,31.8,,,53.2,32,false,14.3,false,survey
+Great Britain,1994,All,35 to 49,29.5,,,46.9,44.5,false,16.2,false,survey
+Great Britain,1994,All,50 to 59,26.7,,,42.5,53.7,false,17.5,false,survey
+Great Britain,1994,All,60 and over,17.3,,,42.5,69.9,false,13.3,false,survey
+Great Britain,1994,Men,16 and over,28.2,,,40.5,52.7,false,16,false,survey
+Great Britain,1994,Men,16 to 24,34.8,,,59,15.1,false,12.1,false,survey
+Great Britain,1994,Men,25 to 34,34,,,50.4,31.5,false,15.1,false,survey
+Great Britain,1994,Men,35 to 49,31.2,,,42,46.3,false,17.7,false,survey
+Great Britain,1994,Men,50 to 59,26.8,,,33.2,59.8,false,20.1,false,survey
+Great Britain,1994,Men,60 and over,18.1,,,26.9,75.3,false,14.1,false,survey
+Great Britain,1994,Women,16 and over,25.6,,,53.7,44.6,false,13.6,false,survey
+Great Britain,1994,Women,16 to 24,33.7,,,57.7,20.4,false,11.7,false,survey
+Great Britain,1994,Women,25 to 34,30.2,,,55.3,32.4,false,13.6,false,survey
+Great Britain,1994,Women,35 to 49,28,,,51.3,42.6,false,14.6,false,survey
+Great Britain,1994,Women,50 to 59,26.5,,,51.7,45.2,false,15,false,survey
+Great Britain,1994,Women,60 and over,16.7,,,54.1,63.6,false,12.6,false,survey
+Great Britain,1996,All,16 and over,28,,,46.9,47.2,false,14.6,false,survey
+Great Britain,1996,All,16 to 24,34.6,,,57.5,18.7,false,11.8,false,survey
+Great Britain,1996,All,25 to 34,36.1,,,51.2,26,false,13.6,false,survey
+Great Britain,1996,All,35 to 49,30.1,,,47.7,42.4,false,16.5,false,survey
+Great Britain,1996,All,50 to 59,27,,,40.6,54.6,false,16.1,false,survey
+Great Britain,1996,All,60 and over,18.3,,,41.9,68.5,false,13.7,false,survey
+Great Britain,1996,Men,16 and over,28.6,,,39.8,52.4,false,15.7,false,survey
+Great Britain,1996,Men,16 to 24,35.1,,,57.1,18.1,false,13.3,false,survey
+Great Britain,1996,Men,25 to 34,38.4,,,48.9,25,false,14.4,false,survey
+Great Britain,1996,Men,35 to 49,30.3,,,42.8,47,false,17.8,false,survey
+Great Britain,1996,Men,50 to 59,28,,,31.5,59.2,false,16.8,false,survey
+Great Britain,1996,Men,60 and over,17.8,,,27.6,75.5,false,15.2,false,survey
+Great Britain,1996,Women,16 and over,27.5,,,52.8,41.7,false,13.6,false,survey
+Great Britain,1996,Women,16 to 24,34.1,,,57.8,19.3,false,10.4,false,survey
+Great Britain,1996,Women,25 to 34,34.2,,,53.2,27,false,12.9,false,survey
+Great Britain,1996,Women,35 to 49,29.9,,,51.8,37.9,false,15.4,false,survey
+Great Britain,1996,Women,50 to 59,26,,,48.8,49.1,false,15.4,false,survey
+Great Britain,1996,Women,60 and over,18.8,,,53.4,59.6,false,12.6,false,survey
+Great Britain,1998,All,16 and over,27.1,,,47.7,48.2,false,14.4,false,survey
+Great Britain,1998,All,16 to 24,35.7,,,57.2,16.7,false,11.6,false,survey
+Great Britain,1998,All,25 to 34,34.9,,,51.5,28,false,12.8,false,survey
+Great Britain,1998,All,35 to 49,30,,,49.5,40.6,false,16,false,survey
+Great Britain,1998,All,50 to 59,27.2,,,40.5,54.3,false,16.4,false,survey
+Great Britain,1998,All,60 and over,15.9,,,44.1,71.6,false,13.9,false,survey
+Great Britain,1998,Men,16 and over,28.2,,,41.2,52,false,15.6,false,survey
+Great Britain,1998,Men,16 to 24,36.1,,,57.2,15.6,false,12.2,false,survey
+Great Britain,1998,Men,25 to 34,37.1,,,49.6,26.3,false,13.2,false,survey
+Great Britain,1998,Men,35 to 49,31.9,,,46.3,40.5,false,17.4,false,survey
+Great Britain,1998,Men,50 to 59,27.2,,,32,59.9,false,17.9,false,survey
+Great Britain,1998,Men,60 and over,16.2,,,29.9,76.9,false,16.2,false,survey
+Great Britain,1998,Women,16 and over,26.1,,,53.2,44.2,false,13.3,false,survey
+Great Britain,1998,Women,16 to 24,35.3,,,57.2,17.6,false,11.1,false,survey
+Great Britain,1998,Women,25 to 34,33,,,53.1,29.5,false,12.5,false,survey
+Great Britain,1998,Women,35 to 49,28.4,,,52.2,40.6,false,14.7,false,survey
+Great Britain,1998,Women,50 to 59,27.2,,,48,47.8,false,15,false,survey
+Great Britain,1998,Women,60 and over,15.7,,,55.5,64.8,false,12.1,false,survey
+Great Britain,2000,All,16 and over,27,,,49.6,46.5,false,13.8,false,survey
+Great Britain,2000,All,16 to 24,32.3,,,60.5,18.1,false,11.1,false,survey
+Great Britain,2000,All,25 to 34,35.5,,,51.6,26.7,false,12.4,false,survey
+Great Britain,2000,All,35 to 49,29.2,,,51.5,39.8,false,15.3,false,survey
+Great Britain,2000,All,50 to 59,27.4,,,42.6,52.2,false,16.1,false,survey
+Great Britain,2000,All,60 and over,15.8,,,45.2,71.2,false,13.5,false,survey
+Great Britain,2000,Men,16 and over,28.5,,,44.5,48.6,false,14.9,false,survey
+Great Britain,2000,Men,16 to 24,32.6,,,61.8,14.4,false,11.9,false,survey
+Great Britain,2000,Men,25 to 34,38.7,,,48.9,24.2,false,13,false,survey
+Great Britain,2000,Men,35 to 49,31.1,,,48.8,39.2,false,16.6,false,survey
+Great Britain,2000,Men,50 to 59,27.2,,,36.8,56.9,false,17.4,false,survey
+Great Britain,2000,Men,60 and over,16.4,,,31.5,76.1,false,15.3,false,survey
+Great Britain,2000,Women,16 and over,25.5,,,54.4,44.1,false,12.7,false,survey
+Great Britain,2000,Women,16 to 24,32,,,59.2,21.5,false,10.2,false,survey
+Great Britain,2000,Women,25 to 34,32.4,,,54.2,29.3,false,11.8,false,survey
+Great Britain,2000,Women,35 to 49,27.3,,,54.2,40.4,false,13.9,false,survey
+Great Britain,2000,Women,50 to 59,27.6,,,48.2,46.7,false,14.8,false,survey
+Great Britain,2000,Women,60 and over,15.4,,,56.1,65,false,12,false,survey
+Great Britain,2001,All,16 and over,26.9,,,49.5,46.7,false,14,false,survey
+Great Britain,2001,All,16 to 24,33.2,,,58.5,20,false,11.5,false,survey
+Great Britain,2001,All,25 to 34,34.4,,,50.1,30.9,false,12.1,false,survey
+Great Britain,2001,All,35 to 49,29.4,,,51.3,39.6,false,15.7,false,survey
+Great Britain,2001,All,50 to 59,25.7,,,44.6,53.5,false,16.2,false,survey
+Great Britain,2001,All,60 and over,16.9,,,46,68.7,false,13.5,false,survey
+Great Britain,2001,Men,16 and over,28.3,,,45,48.5,false,14.9,false,survey
+Great Britain,2001,Men,16 to 24,33.3,,,59.6,17.5,false,11.9,false,survey
+Great Britain,2001,Men,25 to 34,38,,,47.4,27.7,false,12.5,false,survey
+Great Britain,2001,Men,35 to 49,31.2,,,49,38.8,false,16.6,false,survey
+Great Britain,2001,Men,50 to 59,26.4,,,37.6,57.8,false,17.8,false,survey
+Great Britain,2001,Men,60 and over,16.4,,,36.3,74.2,false,15.4,false,survey
+Great Britain,2001,Women,16 and over,25.6,,,53.5,44.9,false,13,false,survey
+Great Britain,2001,Women,16 to 24,33.1,,,57.4,22.2,false,11.1,false,survey
+Great Britain,2001,Women,25 to 34,30.9,,,52.8,34.4,false,11.7,false,survey
+Great Britain,2001,Women,35 to 49,27.7,,,53.4,40.5,false,14.7,false,survey
+Great Britain,2001,Women,50 to 59,25.1,,,51,48.7,false,14.7,false,survey
+Great Britain,2001,Women,60 and over,17.3,,,53.9,62.5,false,12,false,survey
+Great Britain,2002,All,16 and over,25.9,,,50.2,48.1,false,14.2,false,survey
+Great Britain,2002,All,16 to 24,32.5,,,60.8,17.1,false,11,false,survey
+Great Britain,2002,All,25 to 34,34.2,,,50.9,30.5,false,12.5,false,survey
+Great Britain,2002,All,35 to 49,28.1,,,53.5,39.5,false,15.7,false,survey
+Great Britain,2002,All,50 to 59,25.5,,,44.2,54.3,false,16.6,false,survey
+Great Britain,2002,All,60 and over,15.3,,,44.9,72.2,false,14.3,false,survey
+Great Britain,2002,Men,16 and over,26.8,,,45.6,50.7,false,15.2,false,survey
+Great Britain,2002,Men,16 to 24,30.5,,,64,15.2,false,11.3,false,survey
+Great Britain,2002,Men,25 to 34,35.8,,,50.8,27.2,false,13.2,false,survey
+Great Britain,2002,Men,35 to 49,28.9,,,51.3,40.6,false,16.8,false,survey
+Great Britain,2002,Men,50 to 59,26.7,,,38.1,56.8,false,18.3,false,survey
+Great Britain,2002,Men,60 and over,16.7,,,31.8,75.5,false,15.5,false,survey
+Great Britain,2002,Women,16 and over,25,,,54.1,45.5,false,13.2,false,survey
+Great Britain,2002,Women,16 to 24,34.2,,,58,18.6,false,10.8,false,survey
+Great Britain,2002,Women,25 to 34,32.6,,,50.9,33.5,false,11.8,false,survey
+Great Britain,2002,Women,35 to 49,27.4,,,55.5,38.4,false,14.6,false,survey
+Great Britain,2002,Women,50 to 59,24.3,,,50,51.3,false,14.8,false,survey
+Great Britain,2002,Women,60 and over,14.2,,,55.4,68,false,13.2,false,survey
+Great Britain,2003,All,16 and over,26,,,50.5,47.5,false,14,false,survey
+Great Britain,2003,All,16 to 24,31.5,,,61.3,18.4,false,11.3,false,survey
+Great Britain,2003,All,25 to 34,34.4,,,50.9,30,false,12.2,false,survey
+Great Britain,2003,All,35 to 49,30,,,52.1,37.3,false,15,false,survey
+Great Britain,2003,All,50 to 59,24.7,,,45.8,54.3,false,16.7,false,survey
+Great Britain,2003,All,60 and over,15,,,46.6,71.9,false,14.2,false,survey
+Great Britain,2003,Men,16 and over,28,,,45.1,49,false,14.9,false,survey
+Great Britain,2003,Men,16 to 24,32.9,,,61.1,15.3,false,12.3,false,survey
+Great Britain,2003,Men,25 to 34,37.7,,,49,26.2,false,12.7,false,survey
+Great Britain,2003,Men,35 to 49,32.1,,,48.3,37.9,false,15.9,false,survey
+Great Britain,2003,Men,50 to 59,26.4,,,41.3,55.1,false,18.2,false,survey
+Great Britain,2003,Men,60 and over,16.1,,,34,75.5,false,15.4,false,survey
+Great Britain,2003,Women,16 and over,24.2,,,55.2,46,false,13,false,survey
+Great Britain,2003,Women,16 to 24,30.2,,,61.6,21.4,false,10.3,false,survey
+Great Britain,2003,Women,25 to 34,31.4,,,52.7,33.7,false,11.6,false,survey
+Great Britain,2003,Women,35 to 49,28.2,,,55.4,36.8,false,14.2,false,survey
+Great Britain,2003,Women,50 to 59,23.2,,,50.1,53.5,false,15,false,survey
+Great Britain,2003,Women,60 and over,14.1,,,56.8,67.3,false,13.2,false,survey
+Great Britain,2004,All,16 and over,24.6,,,51.8,48.9,false,13.9,false,survey
+Great Britain,2004,All,16 to 24,28.9,,,64.6,18.5,false,10.9,false,survey
+Great Britain,2004,All,25 to 34,31.2,,,54.3,31.7,false,12,false,survey
+Great Britain,2004,All,35 to 49,29.3,,,52.2,38.7,false,15.1,false,survey
+Great Britain,2004,All,50 to 59,24.1,,,45.6,55.7,false,16.8,false,survey
+Great Britain,2004,All,60 and over,14.2,,,47.9,72.8,false,13.7,false,survey
+Great Britain,2004,Men,16 and over,26.4,,,45.9,51.2,false,14.5,false,survey
+Great Britain,2004,Men,16 to 24,30.2,,,63.4,17.4,false,10.9,false,survey
+Great Britain,2004,Men,25 to 34,34.6,,,50.2,30.4,false,12.4,false,survey
+Great Britain,2004,Men,35 to 49,30.9,,,49.5,38.8,false,15.8,false,survey
+Great Britain,2004,Men,50 to 59,25.8,,,40.3,56.8,false,18,false,survey
+Great Britain,2004,Men,60 and over,14.9,,,34.6,77.2,false,14.3,false,survey
+Great Britain,2004,Women,16 and over,23,,,56.9,46.5,false,13.3,false,survey
+Great Britain,2004,Women,16 to 24,27.7,,,65.6,19.6,false,10.9,false,survey
+Great Britain,2004,Women,25 to 34,28.2,,,57.9,33.1,false,11.6,false,survey
+Great Britain,2004,Women,35 to 49,28,,,54.5,38.5,false,14.5,false,survey
+Great Britain,2004,Women,50 to 59,22.5,,,50.7,54.4,false,15.4,false,survey
+Great Britain,2004,Women,60 and over,13.6,,,58.5,67.2,false,13.2,false,survey
+Great Britain,2005,All,16 and over,23.9,,,52.5,49.8,false,13.6,false,survey
+Great Britain,2005,All,16 to 24,28.5,,,65.2,18,false,11.1,false,survey
+Great Britain,2005,All,25 to 34,31.2,,,54.5,31.4,false,11.9,false,survey
+Great Britain,2005,All,35 to 49,27.5,,,54.1,40.2,false,14.7,false,survey
+Great Britain,2005,All,50 to 59,24.4,,,46.2,54.7,false,15.8,false,survey
+Great Britain,2005,All,60 and over,13.7,,,47.5,73.9,false,14.1,false,survey
+Great Britain,2005,Men,16 and over,25.3,,,47.5,51.9,false,14.3,false,survey
+Great Britain,2005,Men,16 to 24,29,,,65.9,14.7,false,11.4,false,survey
+Great Britain,2005,Men,25 to 34,33.6,,,52.7,28.9,false,12.5,false,survey
+Great Britain,2005,Men,35 to 49,29.2,,,51.8,39.3,false,15.3,false,survey
+Great Britain,2005,Men,50 to 59,25.3,,,40.8,57.3,false,16.7,false,survey
+Great Britain,2005,Men,60 and over,14.2,,,35.2,78.1,false,14.9,false,survey
+Great Britain,2005,Women,16 and over,22.7,,,56.8,47.5,false,13,false,survey
+Great Britain,2005,Women,16 to 24,28,,,64.5,20.9,false,10.8,false,survey
+Great Britain,2005,Women,25 to 34,29,,,56.1,33.9,false,11.3,false,survey
+Great Britain,2005,Women,35 to 49,25.9,,,56.1,41,false,14.1,false,survey
+Great Britain,2005,Women,50 to 59,23.5,,,51.3,51.8,false,14.9,false,survey
+Great Britain,2005,Women,60 and over,13.3,,,57.7,68.7,false,13.4,false,survey
+Great Britain,2006,All,16 and over,22,,,54.3,51.9,false,13.8,false,survey
+Great Britain,2006,All,16 to 24,25.5,,,67,22.6,false,10.7,false,survey
+Great Britain,2006,All,25 to 34,29.6,,,54,35.6,false,12.2,false,survey
+Great Britain,2006,All,35 to 49,25.3,,,56,42.5,false,14.9,false,survey
+Great Britain,2006,All,50 to 59,22.4,,,50,55.2,false,15.3,false,survey
+Great Britain,2006,All,60 and over,12.4,,,49.3,75.5,false,15.3,false,survey
+Great Britain,2006,Men,16 and over,23.2,,,49.6,54,false,14.9,false,survey
+Great Britain,2006,Men,16 to 24,26.4,,,66.4,21.3,false,11.5,false,survey
+Great Britain,2006,Men,25 to 34,33.5,,,50.6,32.2,false,12.7,false,survey
+Great Britain,2006,Men,35 to 49,26.2,,,53.9,43.3,false,16.2,false,survey
+Great Britain,2006,Men,50 to 59,22.6,,,46.3,57.9,false,15.9,false,survey
+Great Britain,2006,Men,60 and over,12.9,,,38.4,79.1,false,17.8,false,survey
+Great Britain,2006,Women,16 and over,20.9,,,58.3,49.8,false,12.8,false,survey
+Great Britain,2006,Women,16 to 24,24.7,,,67.6,23.7,false,10,false,survey
+Great Britain,2006,Women,25 to 34,26.2,,,57,39,false,11.6,false,survey
+Great Britain,2006,Women,35 to 49,24.6,,,57.8,41.7,false,13.7,false,survey
+Great Britain,2006,Women,50 to 59,22.1,,,53.5,52.4,false,14.7,false,survey
+Great Britain,2006,Women,60 and over,12.1,,,58.2,71.1,false,13.1,false,survey
+Great Britain,2007,All,16 and over,20.9,,,54.8,53.9,false,13.4,false,survey
+Great Britain,2007,All,16 to 24,26.1,,,68,18.3,false,10.5,false,survey
+Great Britain,2007,All,25 to 34,26.1,,,57.4,38.8,false,11.5,false,survey
+Great Britain,2007,All,35 to 49,23.9,,,55.8,45.9,false,14.5,false,survey
+Great Britain,2007,All,50 to 59,21.3,,,50,57.5,false,15,false,survey
+Great Britain,2007,All,60 and over,12.4,,,49.3,75.5,false,14.2,false,survey
+Great Britain,2007,Men,16 and over,22.1,,,49.9,55.8,false,14.1,false,survey
+Great Britain,2007,Men,16 to 24,26.8,,,68.3,15.4,false,11,false,survey
+Great Britain,2007,Men,25 to 34,29.3,,,53.8,36.7,false,12.1,false,survey
+Great Britain,2007,Men,35 to 49,25.2,,,53.3,45.9,false,15.6,false,survey
+Great Britain,2007,Men,50 to 59,22.1,,,44.9,59.9,false,15.6,false,survey
+Great Britain,2007,Men,60 and over,12.7,,,38.4,79.3,false,15.2,false,survey
+Great Britain,2007,Women,16 and over,19.7,,,59.1,51.8,false,12.6,false,survey
+Great Britain,2007,Women,16 to 24,25.4,,,67.8,21.1,false,10,false,survey
+Great Britain,2007,Women,25 to 34,23.2,,,60.7,41,false,10.8,false,survey
+Great Britain,2007,Women,35 to 49,22.7,,,57.9,45.9,false,13.5,false,survey
+Great Britain,2007,Women,50 to 59,20.5,,,54.6,54.8,false,14.4,false,survey
+Great Britain,2007,Women,60 and over,12.1,,,58.5,70.8,false,13.3,false,survey
+Great Britain,2008,All,16 and over,21.1,,,53.4,54.7,false,13.3,false,survey
+Great Britain,2008,All,16 to 24,26.4,,,66.5,20.8,false,10.7,false,survey
+Great Britain,2008,All,25 to 34,27.3,,,55.4,38.7,false,11.1,false,survey
+Great Britain,2008,All,35 to 49,23.9,,,54.1,47.9,false,14.4,false,survey
+Great Britain,2008,All,50 to 59,21.6,,,51.2,55.7,false,15.1,false,survey
+Great Britain,2008,All,60 and over,12.7,,,47.8,75.6,false,14,false,survey
+Great Britain,2008,Men,16 and over,21.6,,,48.6,57.9,false,13.8,false,survey
+Great Britain,2008,Men,16 to 24,23.7,,,69.5,22.2,false,10.6,false,survey
+Great Britain,2008,Men,25 to 34,29.6,,,53.5,36.1,false,11.7,false,survey
+Great Britain,2008,Men,35 to 49,24.5,,,50.2,50.6,false,14.7,false,survey
+Great Britain,2008,Men,50 to 59,22.8,,,45.9,57.8,false,15.7,false,survey
+Great Britain,2008,Men,60 and over,13.1,,,37.2,79.1,false,15,false,survey
+Great Britain,2008,Women,16 and over,20.6,,,57.7,51.3,false,12.8,false,survey
+Great Britain,2008,Women,16 to 24,28.9,,,63.8,19.8,false,10.8,false,survey
+Great Britain,2008,Women,25 to 34,25.3,,,57,41.2,false,10.5,false,survey
+Great Britain,2008,Women,35 to 49,23.3,,,57.4,45.2,false,14.1,false,survey
+Great Britain,2008,Women,50 to 59,20.5,,,56,53.4,false,14.5,false,survey
+Great Britain,2008,Women,60 and over,12.4,,,56.7,71.3,false,13.1,false,survey
+Great Britain,2009,All,16 and over,21,,,53.7,54.6,false,13.4,false,survey
+Great Britain,2009,All,16 to 24,24.8,,,68.8,20.4,false,10.4,false,survey
+Great Britain,2009,All,25 to 34,25.5,,,57,40.6,false,11.2,false,survey
+Great Britain,2009,All,35 to 49,24.7,,,53.1,47.4,false,14.4,false,survey
+Great Britain,2009,All,50 to 59,21,,,52.3,56,false,15.2,false,survey
+Great Britain,2009,All,60 and over,14,,,47.4,73.4,false,14.5,false,survey
+Great Britain,2009,Men,16 and over,22,,,49.6,56.5,false,14.2,false,survey
+Great Britain,2009,Men,16 to 24,23.5,,,72.3,15.1,false,9.6,false,survey
+Great Britain,2009,Men,25 to 34,27.3,,,56,37.9,false,12.3,false,survey
+Great Britain,2009,Men,35 to 49,26.4,,,49.9,47.3,false,15.2,false,survey
+Great Britain,2009,Men,50 to 59,21.5,,,47.6,58.9,false,16.2,false,survey
+Great Britain,2009,Men,60 and over,14.5,,,37.9,76.6,false,15.4,false,survey
+Great Britain,2009,Women,16 and over,20.2,,,57.3,52.6,false,12.7,false,survey
+Great Britain,2009,Women,16 to 24,26,,,65.7,24.3,false,11,false,survey
+Great Britain,2009,Women,25 to 34,23.9,,,57.9,43.1,false,10,false,survey
+Great Britain,2009,Women,35 to 49,23.2,,,55.8,47.5,false,13.6,false,survey
+Great Britain,2009,Women,50 to 59,20.5,,,56.5,53,false,14.2,false,survey
+Great Britain,2009,Women,60 and over,13.5,,,55.5,69.7,false,13.7,false,survey
+Great Britain,2010,All,16 and over,20.3,,,54.9,54.9,false,13,false,survey
+Great Britain,2010,All,16 to 24,23.1,,,70.6,21.4,false,10.4,false,survey
+Great Britain,2010,All,25 to 34,26.4,,,56.6,39.1,false,10.5,false,survey
+Great Britain,2010,All,35 to 49,23.7,,,53.8,48.7,false,13.8,false,survey
+Great Britain,2010,All,50 to 59,20,,,53.7,56.7,false,15.2,false,survey
+Great Britain,2010,All,60 and over,13.2,,,49.5,73.8,false,14.4,false,survey
+Great Britain,2010,Men,16 and over,20.9,,,51.1,57.2,false,13.8,false,survey
+Great Britain,2010,Men,16 to 24,22.2,,,72,20.3,false,10.6,false,survey
+Great Britain,2010,Men,25 to 34,27.6,,,55.7,37.8,false,10.9,false,survey
+Great Britain,2010,Men,35 to 49,24.9,,,51.7,48.6,false,14.4,false,survey
+Great Britain,2010,Men,50 to 59,20.5,,,49.6,59.3,false,16.9,false,survey
+Great Britain,2010,Men,60 and over,13.4,,,40.5,77.5,false,15.3,false,survey
+Great Britain,2010,Women,16 and over,19.8,,,58.3,52.4,false,12.4,false,survey
+Great Britain,2010,Women,16 to 24,23.8,,,69.3,22.3,false,10.3,false,survey
+Great Britain,2010,Women,25 to 34,25.4,,,57.4,40.4,false,10.1,false,survey
+Great Britain,2010,Women,35 to 49,22.6,,,55.8,48.8,false,13.3,false,survey
+Great Britain,2010,Women,50 to 59,19.6,,,57.4,53.9,false,13.6,false,survey
+Great Britain,2010,Women,60 and over,13.1,,,57.2,69.5,false,13.7,false,survey
+Great Britain,2011,All,16 and over,19.8,,,55.8,55,false,12.8,false,survey
+Great Britain,2011,All,16 to 24,24.2,,,69.8,19.6,false,10.6,false,survey
+Great Britain,2011,All,25 to 34,23.2,,,60.3,41.5,false,10.4,false,survey
+Great Britain,2011,All,35 to 49,23.9,,,54.3,47.7,false,13.4,false,survey
+Great Britain,2011,All,50 to 59,19.2,,,55.9,56.6,false,14.7,false,survey
+Great Britain,2011,All,60 and over,13.1,,,49.9,73.8,false,14.3,false,survey
+Great Britain,2011,Men,16 and over,21,,,52.4,55.9,false,13.3,false,survey
+Great Britain,2011,Men,16 to 24,24,,,70.1,19.9,false,9.9,false,survey
+Great Britain,2011,Men,25 to 34,25.5,,,59.8,36.5,false,10.6,false,survey
+Great Britain,2011,Men,35 to 49,25.2,,,53.2,46.3,false,13.7,false,survey
+Great Britain,2011,Men,50 to 59,20.1,,,53.4,56.9,false,16.1,false,survey
+Great Britain,2011,Men,60 and over,14.1,,,40.8,76.1,false,15.4,false,survey
+Great Britain,2011,Women,16 and over,18.8,,,58.9,54.1,false,12.3,false,survey
+Great Britain,2011,Women,16 to 24,24.5,,,69.6,19.3,false,11.1,false,survey
+Great Britain,2011,Women,25 to 34,21.2,,,60.8,45.9,false,10.2,false,survey
+Great Britain,2011,Women,35 to 49,22.8,,,55.3,49.1,false,13,false,survey
+Great Britain,2011,Women,50 to 59,18.3,,,58.2,56.3,false,13.4,false,survey
+Great Britain,2011,Women,60 and over,12.2,,,57.9,70.9,false,13.1,false,survey
+Great Britain,2012,All,16 and over,20.4,,,59,50.2,false,11.7,false,survey
+Great Britain,2012,All,16 to 24,22.2,,,73.9,14.7,false,9,false,survey
+Great Britain,2012,All,25 to 34,27.4,,,58.7,33.7,false,10.1,false,survey
+Great Britain,2012,All,35 to 49,23.2,,,59.2,43.3,false,12.5,false,survey
+Great Britain,2012,All,50 to 59,20.8,,,56.6,52.1,false,13.7,false,survey
+Great Britain,2012,All,60 and over,12.6,,,52.8,73.3,false,13,false,survey
+Great Britain,2012,Men,16 and over,22.2,,,54.5,51.3,false,12.2,false,survey
+Great Britain,2012,Men,16 to 24,21.9,,,74.8,13.3,false,9.2,false,survey
+Great Britain,2012,Men,25 to 34,31.9,,,54.3,30.3,false,10.5,false,survey
+Great Britain,2012,Men,35 to 49,24.9,,,56.1,43.2,false,12.9,false,survey
+Great Britain,2012,Men,50 to 59,22.4,,,53.1,52.3,false,14.2,false,survey
+Great Britain,2012,Men,60 and over,13,,,42.7,77.3,false,14.5,false,survey
+Great Britain,2012,Women,16 and over,18.8,,,63.3,48.9,false,11.2,false,survey
+Great Britain,2012,Women,16 to 24,22.6,,,73.1,16.1,false,8.8,false,survey
+Great Britain,2012,Women,25 to 34,22.7,,,63.3,38.1,false,9.5,false,survey
+Great Britain,2012,Women,35 to 49,21.4,,,62.2,43.4,false,12.1,false,survey
+Great Britain,2012,Women,50 to 59,19.3,,,60,51.8,false,13.2,false,survey
+Great Britain,2012,Women,60 and over,12.3,,,61.4,68.1,false,11.8,false,survey
+Great Britain,2013,All,16 and over,19.2,,,58.1,54.3,false,12.1,false,survey
+Great Britain,2013,All,16 to 24,23.4,,,71.3,18.5,false,11,false,survey
+Great Britain,2013,All,25 to 34,25.5,,,57.8,39.6,false,10.2,false,survey
+Great Britain,2013,All,35 to 49,22,,,56.8,49.2,false,12.7,false,survey
+Great Britain,2013,All,50 to 59,19.2,,,56.7,55.6,false,13.7,false,survey
+Great Britain,2013,All,60 and over,10.7,,,53.7,76.9,false,13.3,false,survey
+Great Britain,2013,Men,16 and over,21.6,,,53.6,53.4,false,13,false,survey
+Great Britain,2013,Men,16 to 24,26.4,,,70.6,10.1,false,12.1,false,survey
+Great Britain,2013,Men,25 to 34,30.4,,,52.6,36,false,10.7,false,survey
+Great Britain,2013,Men,35 to 49,24.2,,,53.4,48,false,13.9,false,survey
+Great Britain,2013,Men,50 to 59,19.6,,,55.1,56.4,false,15.5,false,survey
+Great Britain,2013,Men,60 and over,11.9,,,44.7,78.6,false,13.7,false,survey
+Great Britain,2013,Women,16 and over,16.8,,,62.4,55.3,false,11,false,survey
+Great Britain,2013,Women,16 to 24,20.3,,,72,27.6,false,9.5,false,survey
+Great Britain,2013,Women,25 to 34,20.4,,,63.2,44.5,false,9.3,false,survey
+Great Britain,2013,Women,35 to 49,19.7,,,60.2,50.4,false,11.3,false,survey
+Great Britain,2013,Women,50 to 59,18.9,,,58.1,54.8,false,12,false,survey
+Great Britain,2013,Women,60 and over,9.6,,,61.7,74.8,false,12.9,false,survey
+Great Britain,2014,All,16 and over,18.8,,,58.6,54.6,false,11.4,false,survey
+Great Britain,2014,All,16 to 24,23.1,,,71.2,20,false,9.7,false,survey
+Great Britain,2014,All,25 to 34,24.2,,,58.8,41.3,false,9.6,false,survey
+Great Britain,2014,All,35 to 49,21,,,57.5,50.6,false,11.7,false,survey
+Great Britain,2014,All,50 to 59,18.9,,,58.4,54.6,false,13.4,false,survey
+Great Britain,2014,All,60 and over,11.4,,,53.6,75.3,false,13,false,survey
+Great Britain,2014,Men,16 and over,20.4,,,54.5,55.1,false,12.2,false,survey
+Great Britain,2014,Men,16 to 24,25.2,,,69.7,16.7,false,10.5,false,survey
+Great Britain,2014,Men,25 to 34,26.5,,,56,39.8,false,10.3,false,survey
+Great Britain,2014,Men,35 to 49,22.5,,,54.3,50.9,false,12.2,false,survey
+Great Britain,2014,Men,50 to 59,19.8,,,55.5,55.6,false,14.4,false,survey
+Great Britain,2014,Men,60 and over,12.4,,,45,77.4,false,14.6,false,survey
+Great Britain,2014,Women,16 and over,17.2,,,62.6,53.9,false,10.5,false,survey
+Great Britain,2014,Women,16 to 24,20.9,,,72.6,23.8,false,8.7,false,survey
+Great Britain,2014,Women,25 to 34,21.8,,,61.6,43.1,false,8.8,false,survey
+Great Britain,2014,Women,35 to 49,19.6,,,60.6,50.3,false,11.1,false,survey
+Great Britain,2014,Women,50 to 59,18,,,61.3,53.4,false,12.3,false,survey
+Great Britain,2014,Women,60 and over,10.6,,,61,72.7,false,11.4,false,survey
+Great Britain,2015,All,16 and over,17.8,16.8,18.9,58.8,56.7,false,11.3,false,survey
+Great Britain,2015,All,16 to 24,23.5,19.7,27.4,69.3,23.3,false,9.3,false,survey
+Great Britain,2015,All,25 to 34,24.2,21.4,27,61.3,37.5,false,9.8,false,survey
+Great Britain,2015,All,35 to 49,20.3,18.3,22.3,57.6,52.1,false,11.5,false,survey
+Great Britain,2015,All,50 to 59,16,13.9,18.2,59.1,60.8,false,13.6,false,survey
+Great Britain,2015,All,60 and over,10.4,9.1,11.6,53.2,77.9,false,13.2,false,survey
+Great Britain,2015,Men,16 and over,19.1,17.6,20.7,56.2,56.3,false,11.6,false,survey
+Great Britain,2015,Men,16 to 24,24.1,18.6,29.7,68.2,24,false,9.1,false,survey
+Great Britain,2015,Men,25 to 34,25.4,20.8,29.9,60.2,36.2,false,9.9,false,survey
+Great Britain,2015,Men,35 to 49,22.3,19.3,25.4,58.2,46.5,false,11.8,false,survey
+Great Britain,2015,Men,50 to 59,16.5,13.3,19.6,57.6,61.1,false,13.9,false,survey
+Great Britain,2015,Men,60 and over,11.4,9.6,13.2,44.8,79.4,false,14.3,false,survey
+Great Britain,2015,Women,16 and over,16.6,15.3,17.9,61.3,57,false,11,false,survey
+Great Britain,2015,Women,16 to 24,22.9,17.3,28.5,70.5,22.4,false,9.6,false,survey
+Great Britain,2015,Women,25 to 34,23,19.6,26.5,62.3,38.9,false,9.7,false,survey
+Great Britain,2015,Women,35 to 49,18.3,15.8,20.9,57,57.4,false,11.2,false,survey
+Great Britain,2015,Women,50 to 59,15.6,12.9,18.3,60.5,60.4,false,13.3,false,survey
+Great Britain,2015,Women,60 and over,9.4,7.9,11,60.6,76.1,false,12,false,survey
+Great Britain,2016,All,16 and over,16.1,15.1,17.1,59.2,60.6,false,11.5,false,survey
+Great Britain,2016,All,16 to 24,16.6,13.3,19.9,77.2,27,false,8.4,false,survey
+Great Britain,2016,All,25 to 34,23,20.3,25.7,59.3,43.6,false,10,false,survey
+Great Britain,2016,All,35 to 49,18.2,16.3,20.2,57.5,57,false,12.2,false,survey
+Great Britain,2016,All,50 to 59,15,12.9,17.1,60,62.4,false,13.3,false,survey
+Great Britain,2016,All,60 and over,10.6,9.4,11.8,51.6,78.1,false,13.6,false,survey
+Great Britain,2016,Men,16 and over,17.7,16.2,19.2,55.8,60,false,12,false,survey
+Great Britain,2016,Men,16 to 24,17.2,12.4,21.9,77.6,23.6,false,7.9,false,survey
+Great Britain,2016,Men,25 to 34,26.3,21.9,30.7,56.2,39.9,false,10.2,false,survey
+Great Britain,2016,Men,35 to 49,19.6,16.7,22.4,54.3,57.1,false,12.8,false,survey
+Great Britain,2016,Men,50 to 59,17.4,14.1,20.8,59.2,57.3,false,13.9,false,survey
+Great Britain,2016,Men,60 and over,11.1,9.2,12.9,43.7,80.4,false,15.3,false,survey
+Great Britain,2016,Women,16 and over,14.5,13.3,15.8,62.5,61.3,false,11,false,survey
+Great Britain,2016,Women,16 to 24,16,11.4,20.7,76.9,30.5,false,9,false,survey
+Great Britain,2016,Women,25 to 34,19.6,16.6,22.7,62.3,47.9,false,9.6,false,survey
+Great Britain,2016,Women,35 to 49,16.9,14.4,19.4,60.7,56.9,false,11.5,false,survey
+Great Britain,2016,Women,50 to 59,12.8,10.1,15.4,60.8,67.5,false,12.5,false,survey
+Great Britain,2016,Women,60 and over,10.2,8.6,11.8,58.5,75.4,false,12,false,survey
+Great Britain,2017,All,16 and over,16.8,15.6,17.9,58.6,59.5,false,10.9,false,survey
+Great Britain,2017,All,16 to 24,19.9,15.7,24.1,73.9,23.6,false,8.5,false,survey
+Great Britain,2017,All,25 to 34,21.9,19,24.9,60.6,44.3,false,10.3,false,survey
+Great Britain,2017,All,35 to 49,21.1,18.8,23.4,55.3,52.7,false,10.7,false,survey
+Great Britain,2017,All,50 to 59,17.5,15.1,19.9,58,58.3,false,12.3,false,survey
+Great Britain,2017,All,60 and over,8.3,7.1,9.4,53.3,82.2,false,13.2,false,survey
+Great Britain,2017,Men,16 and over,18.7,16.9,20.4,54.3,59.2,false,11.4,false,survey
+Great Britain,2017,Men,16 to 24,23.9,17.9,29.9,68.8,23.3,false,9.4,false,survey
+Great Britain,2017,Men,25 to 34,22.5,17.8,27.3,60.8,42.5,false,11.3,false,survey
+Great Britain,2017,Men,35 to 49,23.7,20.3,27.1,50.9,51.7,false,10.7,false,survey
+Great Britain,2017,Men,50 to 59,19.4,15.9,22.8,53.8,58.1,false,12.5,false,survey
+Great Britain,2017,Men,60 and over,8.6,6.9,10.3,46,84,false,14.9,false,survey
+Great Britain,2017,Women,16 and over,15,13.6,16.4,62.7,59.8,false,10.3,false,survey
+Great Britain,2017,Women,16 to 24,15.7,10.2,21.3,79.3,24.1,false,7.2,false,survey
+Great Britain,2017,Women,25 to 34,21.3,17.7,25,60.4,46.1,false,9.2,false,survey
+Great Britain,2017,Women,35 to 49,18.6,15.8,21.5,59.6,53.9,false,10.7,false,survey
+Great Britain,2017,Women,50 to 59,15.6,12.5,18.7,62.3,58.6,false,12.2,false,survey
+Great Britain,2017,Women,60 and over,8,6.5,9.5,59.6,80.2,false,11.6,false,survey
+Great Britain,2018,All,16 and over,16.6,15.2,17.9,57.2,61.3,false,9.8,false,adjusted
+Great Britain,2018,All,16 to 24,23.6,17.5,29.7,72.1,15.6,false,5.7,false,adjusted
+Great Britain,2018,All,25 to 34,20.8,16.8,24.7,63.6,43,false,8.3,false,adjusted
+Great Britain,2018,All,35 to 49,18.6,16,21.2,54.5,59.2,false,11.4,false,adjusted
+Great Britain,2018,All,50 to 59,15.2,12.8,17.6,53.3,67.5,false,11.4,false,adjusted
+Great Britain,2018,All,60 and over,10.2,8.7,11.6,51.4,79,false,13.3,false,adjusted
+Great Britain,2018,Men,16 and over,17,15,19,54.1,63,false,10.1,false,adjusted
+Great Britain,2018,Men,16 to 24,28,18.5,37.4,69.5,8.4,false,7.1,false,adjusted
+Great Britain,2018,Men,25 to 34,19.1,13.7,24.6,66.5,43,false,10.7,false,adjusted
+Great Britain,2018,Men,35 to 49,20.3,16.4,24.1,49,60.3,false,11.1,false,adjusted
+Great Britain,2018,Men,50 to 59,14.5,11.5,17.5,48.4,71.9,false,10.3,false,adjusted
+Great Britain,2018,Men,60 and over,8.8,6.9,10.8,46.5,83.5,false,14.5,false,adjusted
+Great Britain,2018,Women,16 and over,16.2,14.4,18,60.2,59.4,false,9.5,false,adjusted
+Great Britain,2018,Women,16 to 24,18.4,11.5,25.3,75.1,26.1,false,2,false,adjusted
+Great Britain,2018,Women,25 to 34,22.3,16.7,27.9,60.9,43,false,6.3,false,adjusted
+Great Britain,2018,Women,35 to 49,16.9,13.4,20.4,59.9,57.8,false,12,false,adjusted
+Great Britain,2018,Women,50 to 59,15.8,12,19.6,58.2,62.2,false,12.6,false,adjusted
+Great Britain,2018,Women,60 and over,11.3,9.2,13.5,55.7,74.4,false,12.3,false,adjusted
+Great Britain,2019,All,16 and over,15.8,14.7,16.8,58,62.5,false,10.6,false,adjusted
+Great Britain,2019,All,16 to 24,18.3,12.8,23.8,77.7,18,false,5.4,false,adjusted
+Great Britain,2019,All,25 to 34,21.8,17.3,26.2,62.3,42.3,false,8.6,false,adjusted
+Great Britain,2019,All,35 to 49,16.5,13.7,19.4,56,62.4,false,12.3,false,adjusted
+Great Britain,2019,All,50 to 59,18.4,15.2,21.5,53.3,60.7,false,12.2,false,adjusted
+Great Britain,2019,All,60 and over,9.5,8.4,10.5,51.1,80.6,false,14.2,false,adjusted
+Great Britain,2019,Men,16 and over,17.9,15.9,19.8,54.8,60.5,false,10.8,false,adjusted
+Great Britain,2019,Men,16 to 24,20.7,12.7,28.8,76.1,13.3,true,5.9,false,adjusted
+Great Britain,2019,Men,25 to 34,22.8,15.7,30,61.3,40.9,false,7,false,adjusted
+Great Britain,2019,Men,35 to 49,19,14.7,23.3,52.6,60,false,13.4,false,adjusted
+Great Britain,2019,Men,50 to 59,21.8,16.8,26.8,52.1,54.4,false,10.8,false,adjusted
+Great Britain,2019,Men,60 and over,10.4,8.6,12.2,43.6,81.5,false,15.6,false,adjusted
+Great Britain,2019,Women,16 and over,13.8,12.1,15.4,61,64.8,false,10.4,false,adjusted
+Great Britain,2019,Women,16 to 24,15.2,8,22.4,79.7,24.8,true,2.4,false,adjusted
+Great Britain,2019,Women,25 to 34,20.8,14.7,27,63.1,43.5,false,9.9,false,adjusted
+Great Britain,2019,Women,35 to 49,14.3,10.1,18.5,59.2,65,false,10.9,false,adjusted
+Great Britain,2019,Women,50 to 59,14.6,10.8,18.4,54.5,67.9,false,13.6,false,adjusted
+Great Britain,2019,Women,60 and over,8.7,7.2,10.1,57.5,79.6,false,12.4,false,adjusted
+Great Britain,2020,All,16 and over,14.5,13.9,15.1,59.8,64,false,9.3,false,modelled
+Great Britain,2020,All,16 to 24,15.2,13.3,17.1,80.3,23,false,5.3,false,modelled
+Great Britain,2020,All,25 to 34,18.1,16.3,20,66.4,46.1,false,8,false,modelled
+Great Britain,2020,All,35 to 49,16.9,15.4,18.3,57.9,59.9,false,9.7,false,modelled
+Great Britain,2020,All,50 to 59,16.3,14.9,17.6,54.6,64.2,false,11.8,false,modelled
+Great Britain,2020,All,60 and over,9.4,8.7,10.1,52,80.4,false,12.5,false,modelled
+Great Britain,2020,Men,16 and over,15.3,14.4,16.1,56.7,64.7,false,9.7,false,modelled
+Great Britain,2020,Men,16 to 24,15.9,13.1,18.7,80.1,20.5,false,6.9,false,modelled
+Great Britain,2020,Men,25 to 34,18.4,16,20.9,67.5,43.3,false,8.9,false,modelled
+Great Britain,2020,Men,35 to 49,18.7,16.7,20.8,54.7,58.7,false,10.4,false,modelled
+Great Britain,2020,Men,50 to 59,16.4,14.4,18.4,51.9,65.9,false,12.1,false,modelled
+Great Britain,2020,Men,60 and over,9.8,8.9,10.6,44.2,82.5,false,13.9,false,modelled
+Great Britain,2020,Women,16 and over,13.7,12.9,14.6,62.7,63.2,false,8.9,false,modelled
+Great Britain,2020,Women,16 to 24,14.4,11.9,17,80.5,25.8,false,5.1,false,modelled
+Great Britain,2020,Women,25 to 34,17.9,15.2,20.5,65.3,48.6,false,8.8,false,modelled
+Great Britain,2020,Women,35 to 49,15.1,13,17.2,61.1,61.3,false,8.1,false,modelled
+Great Britain,2020,Women,50 to 59,16.1,14.2,18.1,57.2,62.3,false,11.8,false,modelled
+Great Britain,2020,Women,60 and over,9.1,8,10.3,58.8,77.8,false,11.1,false,modelled
+Great Britain,2021,All,16 and over,12.7,12.4,12.9,61.7,66.9,false,9.8,false,modelled
+Great Britain,2021,All,16 to 24,13.1,12.3,13.9,82.9,23.6,false,5.2,false,modelled
+Great Britain,2021,All,25 to 34,16.8,16,17.5,67.3,48.8,false,8.4,false,modelled
+Great Britain,2021,All,35 to 49,14.8,14.2,15.4,60.3,62.8,false,9.8,false,modelled
+Great Britain,2021,All,50 to 59,14.8,14.1,15.5,56.3,66.1,false,11.9,false,modelled
+Great Britain,2021,All,60 and over,7.7,7.4,8,53.9,83.3,false,12.6,false,modelled
+Great Britain,2021,Men,16 and over,13.7,13.3,14.1,58.4,67.1,false,10.2,false,modelled
+Great Britain,2021,Men,16 to 24,13.5,12.3,14.6,82.9,21.3,false,6.6,false,modelled
+Great Britain,2021,Men,25 to 34,17.4,16.2,18.6,66.1,48.8,false,8.6,false,modelled
+Great Britain,2021,Men,35 to 49,16.3,15.4,17.2,57.7,61.5,false,10.2,false,modelled
+Great Britain,2021,Men,50 to 59,16.1,15,17.2,53.3,65.5,false,12.2,false,modelled
+Great Britain,2021,Men,60 and over,8.4,8,8.9,46.4,84.3,false,13.8,false,modelled
+Great Britain,2021,Women,16 and over,11.7,11.4,12,64.8,66.7,false,9.3,false,modelled
+Great Britain,2021,Women,16 to 24,12.7,11.6,13.7,82.9,26,false,4.7,false,modelled
+Great Britain,2021,Women,25 to 34,16.1,15.1,17.2,68.5,48.7,false,8.9,false,modelled
+Great Britain,2021,Women,35 to 49,13.3,12.5,14.1,62.8,64.4,false,8.6,false,modelled
+Great Britain,2021,Women,50 to 59,13.6,12.6,14.6,59.1,66.7,false,12,false,modelled
+Great Britain,2021,Women,60 and over,7,6.6,7.4,60.6,82.2,false,11.3,false,modelled
+Great Britain,2022,All,16 and over,11.2,10.8,11.6,63.4,69.4,false,10.5,false,survey
+Great Britain,2022,All,16 to 24,10.5,9.3,11.6,86,25.5,false,6.3,false,survey
+Great Britain,2022,All,25 to 34,13.8,12.7,15,72.2,50.1,false,9.4,false,survey
+Great Britain,2022,All,35 to 49,11.8,11,12.6,63.2,67.9,false,9.3,false,survey
+Great Britain,2022,All,50 to 59,14.9,13.9,15.9,55,66.9,false,12,false,survey
+Great Britain,2022,All,60 and over,7.9,7.5,8.2,54,82.9,false,13.1,false,survey
+Great Britain,2022,Men,16 and over,12.5,11.9,13.1,59.9,68.9,false,11.1,false,survey
+Great Britain,2022,Men,16 to 24,9.9,8.2,11.6,86.5,26.7,false,8.9,false,survey
+Great Britain,2022,Men,25 to 34,14.4,12.6,16.1,71.8,49.1,false,9.2,false,survey
+Great Britain,2022,Men,35 to 49,13.7,12.4,15,59.2,66.5,false,9.2,false,survey
+Great Britain,2022,Men,50 to 59,17.3,15.7,18.9,51.7,64.2,false,12,false,survey
+Great Britain,2022,Men,60 and over,9,8.4,9.7,46.4,83.1,false,14.6,false,survey
+Great Britain,2022,Women,16 and over,10,9.5,10.4,66.7,70,false,9.7,false,survey
+Great Britain,2022,Women,16 to 24,11,9.4,12.6,85.4,24.3,false,3.7,false,survey
+Great Britain,2022,Women,25 to 34,13.3,11.8,14.8,72.7,51.2,false,9.6,false,survey
+Great Britain,2022,Women,35 to 49,10,9,11,67.1,69.7,false,9.6,false,survey
+Great Britain,2022,Women,50 to 59,12.5,11.3,13.7,58.3,70,false,12.1,false,survey
+Great Britain,2022,Women,60 and over,6.8,6.3,7.3,60.7,82.7,false,11.3,false,survey
+Great Britain,2023,All,16 and over,10.5,10.2,10.9,63.8,70.9,false,11.3,false,survey
+Great Britain,2023,All,16 to 24,8.2,7.1,9.3,87.7,33.4,false,5.2,false,survey
+Great Britain,2023,All,25 to 34,12.8,11.6,14.1,71.8,54.6,false,9.8,false,survey
+Great Britain,2023,All,35 to 49,11.6,10.7,12.5,63.4,68.2,false,11.2,false,survey
+Great Britain,2023,All,50 to 59,14.5,13.4,15.5,55.7,67.3,false,13.3,false,survey
+Great Britain,2023,All,60 and over,7.6,7.2,8,54.6,83.3,false,13,false,survey
+Great Britain,2023,Men,16 and over,11.5,10.9,12.1,60.8,70.6,false,11.7,false,survey
+Great Britain,2023,Men,16 to 24,7.1,5.7,8.5,89.1,35,false,4.9,false,survey
+Great Britain,2023,Men,25 to 34,13.8,11.9,15.8,70.6,52.9,false,9.8,false,survey
+Great Britain,2023,Men,35 to 49,13.8,12.4,15.2,60.5,65.1,false,11.6,false,survey
+Great Britain,2023,Men,50 to 59,16,14.4,17.6,51.6,66.9,false,13.8,false,survey
+Great Britain,2023,Men,60 and over,8.1,7.5,8.7,48.2,84.3,false,13.8,false,survey
+Great Britain,2023,Women,16 and over,9.6,9.1,10.1,66.7,71.1,false,10.9,false,survey
+Great Britain,2023,Women,16 to 24,9.4,7.8,11.1,86.1,32.1,false,5.5,false,survey
+Great Britain,2023,Women,25 to 34,11.8,10.3,13.4,72.9,56.4,false,9.8,false,survey
+Great Britain,2023,Women,35 to 49,9.6,8.5,10.7,66.2,71.6,false,10.6,false,survey
+Great Britain,2023,Women,50 to 59,12.9,11.5,14.3,59.9,67.8,false,12.8,false,survey
+Great Britain,2023,Women,60 and over,7.1,6.6,7.7,60.2,82.1,false,12.2,false,survey
+Great Britain,2024,All,16 and over,9.1,8.7,9.6,64.6,74.2,false,11.2,false,survey
+Great Britain,2024,All,16 to 24,8.2,6.6,9.7,88.2,31.1,false,6,true,survey
+Great Britain,2024,All,25 to 34,9.5,8.2,10.9,75.5,61.1,false,7.4,false,survey
+Great Britain,2024,All,35 to 49,10.6,9.5,11.7,64.5,70.1,false,10.4,false,survey
+Great Britain,2024,All,50 to 59,12.4,11.2,13.7,56,71.7,false,14.7,false,survey
+Great Britain,2024,All,60 and over,6.6,6.2,7.1,54.3,85.5,false,12.8,false,survey
+Great Britain,2024,Men,16 and over,10.2,9.5,10.9,61.9,73.2,false,12.2,false,survey
+Great Britain,2024,Men,16 to 24,8.5,6.2,10.7,88.4,27.3,false,6.1,true,survey
+Great Britain,2024,Men,25 to 34,10.2,8.1,12.2,75.8,58,false,6.8,true,survey
+Great Britain,2024,Men,35 to 49,12.5,10.7,14.4,61.8,67.1,false,11.6,false,survey
+Great Britain,2024,Men,50 to 59,14.8,12.9,16.7,52,69.2,false,16.7,false,survey
+Great Britain,2024,Men,60 and over,7.1,6.4,7.8,48.6,86.2,false,13.7,false,survey
+Great Britain,2024,Women,16 and over,8.1,7.5,8.6,67.2,75.4,false,10,false,survey
+Great Britain,2024,Women,16 to 24,7.9,5.8,10,87.9,34.7,false,5.9,true,survey
+Great Britain,2024,Women,25 to 34,8.9,7.2,10.6,75.2,64.1,false,7.9,true,survey
+Great Britain,2024,Women,35 to 49,8.7,7.4,10,67,73.5,false,8.2,false,survey
+Great Britain,2024,Women,50 to 59,10.3,8.7,11.8,59.7,74.5,false,12.3,false,survey
+Great Britain,2024,Women,60 and over,6.2,5.7,6.8,59.5,84.6,false,12,false,survey
+Great Britain,2025,All,16 and over,8.7,8.3,9.2,66.3,74.1,false,10,false,survey
+Great Britain,2025,All,16 to 24,10.5,8.9,12.1,84.6,31.8,false,3.4,false,survey
+Great Britain,2025,All,25 to 34,9.2,7.9,10.5,76.4,60.8,false,6.6,false,survey
+Great Britain,2025,All,35 to 49,9.8,8.7,10.8,68.1,69.4,false,10.9,false,survey
+Great Britain,2025,All,50 to 59,10.5,9.4,11.6,57.9,75,false,12.8,false,survey
+Great Britain,2025,All,60 and over,6.2,5.8,6.6,56.4,85.8,false,12.4,false,survey
+Great Britain,2025,Men,16 and over,9.8,9.1,10.5,63.7,73.1,false,10.9,false,survey
+Great Britain,2025,Men,16 to 24,10,7.7,12.3,85.4,31.7,false,3.7,true,survey
+Great Britain,2025,Men,25 to 34,10.9,8.8,13,75.4,55.6,false,7,true,survey
+Great Britain,2025,Men,35 to 49,11.4,9.8,13.1,66.1,66.4,false,11.8,false,survey
+Great Britain,2025,Men,50 to 59,11.6,10,13.3,54.9,74.2,false,14.2,false,survey
+Great Britain,2025,Men,60 and over,7,6.4,7.7,50.4,85.8,false,12.7,false,survey
+Great Britain,2025,Women,16 and over,7.7,7.2,8.3,68.8,75.2,false,9,false,survey
+Great Britain,2025,Women,16 to 24,11,8.8,13.2,83.9,31.9,false,3.1,true,survey
+Great Britain,2025,Women,25 to 34,7.5,6,9,77.5,66.6,false,6.2,true,survey
+Great Britain,2025,Women,35 to 49,8.2,6.9,9.4,70,72.8,false,9.7,false,survey
+Great Britain,2025,Women,50 to 59,9.5,8.1,11,60.6,75.8,false,11,false,survey
+Great Britain,2025,Women,60 and over,5.4,4.9,5.9,61.8,85.8,false,12,false,survey
+England,2000,All,16 and over,26.8,,,49.7,46.8,false,13.6,false,survey
+England,2000,All,16 to 24,32.9,,,59.8,18.2,false,11.1,false,survey
+England,2000,All,25 to 34,35.4,,,52,26.3,false,12,false,survey
+England,2000,All,35 to 49,28.9,,,51.7,40.2,false,15.1,false,survey
+England,2000,All,50 to 59,26.4,,,43.4,53.3,false,15.9,false,survey
+England,2000,All,60 and over,15.6,,,44.9,71.8,false,13.5,false,survey
+England,2000,Men,16 and over,28.6,,,44.2,48.7,false,14.7,false,survey
+England,2000,Men,16 to 24,33.6,,,60.6,14.7,false,11.9,false,survey
+England,2000,Men,25 to 34,39,,,49.1,23.4,false,12.6,false,survey
+England,2000,Men,35 to 49,31.1,,,48.7,39.3,false,16.3,false,survey
+England,2000,Men,50 to 59,26.9,,,36.7,57.5,false,17.2,false,survey
+England,2000,Men,60 and over,15.9,,,31.1,76.8,false,15.4,false,survey
+England,2000,Women,16 and over,25,,,54.8,44.6,false,12.5,false,survey
+England,2000,Women,16 to 24,32.2,,,59,21.5,false,10.2,false,survey
+England,2000,Women,25 to 34,32.1,,,54.7,29.3,false,11.4,false,survey
+England,2000,Women,35 to 49,26.7,,,54.6,41.1,false,13.7,false,survey
+England,2000,Women,50 to 59,26,,,49.9,48,false,14.6,false,survey
+England,2000,Women,60 and over,15.2,,,55.9,65.4,false,11.8,false,survey
+England,2001,All,16 and over,26.5,,,49.5,47.4,false,13.8,false,survey
+England,2001,All,16 to 24,33,,,59,19.5,false,11.6,false,survey
+England,2001,All,25 to 34,34.2,,,49.6,32.1,false,12,false,survey
+England,2001,All,35 to 49,29.3,,,51.3,39.9,false,15.6,false,survey
+England,2001,All,50 to 59,24.7,,,45.1,55,false,16,false,survey
+England,2001,All,60 and over,16.3,,,46,69.9,false,13.2,false,survey
+England,2001,Men,16 and over,28.1,,,44.9,49.1,false,14.8,false,survey
+England,2001,Men,16 to 24,32.8,,,60.7,16.7,false,11.9,false,survey
+England,2001,Men,25 to 34,38.4,,,46.6,28.1,false,12.4,false,survey
+England,2001,Men,35 to 49,31.4,,,48.5,38.9,false,16.5,false,survey
+England,2001,Men,50 to 59,25.2,,,37.8,59.5,false,18.1,false,survey
+England,2001,Men,60 and over,15.8,,,36.3,75.2,false,14.7,false,survey
+England,2001,Women,16 and over,25.1,,,53.8,45.7,false,12.9,false,survey
+England,2001,Women,16 to 24,33.2,,,57.5,22,false,11.2,false,survey
+England,2001,Women,25 to 34,30.3,,,52.4,36.2,false,11.5,false,survey
+England,2001,Women,35 to 49,27.2,,,54,41,false,14.5,false,survey
+England,2001,Women,50 to 59,24.2,,,51.8,49.7,false,14.1,false,survey
+England,2001,Women,60 and over,16.7,,,54,63.7,false,12.1,false,survey
+England,2002,All,16 and over,25.5,,,50.2,48.7,false,14.1,false,survey
+England,2002,All,16 to 24,32.5,,,61,16.7,false,10.9,false,survey
+England,2002,All,25 to 34,34.1,,,50.7,30.7,false,12.4,false,survey
+England,2002,All,35 to 49,27.6,,,53.7,40.4,false,15.5,false,survey
+England,2002,All,50 to 59,25.3,,,43.9,54.9,false,16.9,false,survey
+England,2002,All,60 and over,14.7,,,45,73.2,false,14.1,false,survey
+England,2002,Men,16 and over,26.6,,,45.4,51.3,false,15.2,false,survey
+England,2002,Men,16 to 24,31.2,,,63.6,14.4,false,11.1,false,survey
+England,2002,Men,25 to 34,35.7,,,50.9,27.3,false,13.1,false,survey
+England,2002,Men,35 to 49,28.8,,,50.7,41.6,false,16.7,false,survey
+England,2002,Men,50 to 59,26.3,,,38.1,57.5,false,18.7,false,survey
+England,2002,Men,60 and over,15.9,,,31.8,76.7,false,15.5,false,survey
+England,2002,Women,16 and over,24.6,,,54.4,46,false,13,false,survey
+England,2002,Women,16 to 24,33.6,,,58.7,18.6,false,10.8,false,survey
+England,2002,Women,25 to 34,32.7,,,50.6,33.8,false,11.7,false,survey
+England,2002,Women,35 to 49,26.5,,,56.4,39.2,false,14.4,false,survey
+England,2002,Women,50 to 59,24.3,,,49.5,51.8,false,15,false,survey
+England,2002,Women,60 and over,13.8,,,55.7,68.8,false,12.9,false,survey
+England,2003,All,16 and over,25.4,,,50.7,48.4,false,13.8,false,survey
+England,2003,All,16 to 24,30.8,,,62.3,18.3,false,11.2,false,survey
+England,2003,All,25 to 34,34,,,50.7,31,false,12,false,survey
+England,2003,All,35 to 49,29.5,,,52.5,37.8,false,14.8,false,survey
+England,2003,All,50 to 59,23.8,,,46.3,55.6,false,16.5,false,survey
+England,2003,All,60 and over,14.3,,,46.4,73.3,false,14,false,survey
+England,2003,Men,16 and over,27.3,,,45.5,49.9,false,14.8,false,survey
+England,2003,Men,16 to 24,32,,,61.9,15.9,false,12.2,false,survey
+England,2003,Men,25 to 34,37.4,,,48.7,27.2,false,12.5,false,survey
+England,2003,Men,35 to 49,31.4,,,48.9,38.6,false,15.7,false,survey
+England,2003,Men,50 to 59,25.4,,,41.9,56.2,false,18.1,false,survey
+England,2003,Men,60 and over,15.2,,,34,77,false,15.2,false,survey
+England,2003,Women,16 and over,23.7,,,55.4,46.8,false,12.8,false,survey
+England,2003,Women,16 to 24,29.6,,,62.6,20.7,false,10.2,false,survey
+England,2003,Women,25 to 34,30.9,,,52.5,34.8,false,11.3,false,survey
+England,2003,Women,35 to 49,27.9,,,55.8,36.9,false,13.9,false,survey
+England,2003,Women,50 to 59,22.4,,,50.5,54.8,false,14.9,false,survey
+England,2003,Women,60 and over,13.6,,,56.5,68.8,false,12.8,false,survey
+England,2004,All,16 and over,24.7,,,51.5,49.1,false,13.6,false,survey
+England,2004,All,16 to 24,29.7,,,63.5,18.5,false,10.9,false,survey
+England,2004,All,25 to 34,30.8,,,54.1,32.9,false,11.7,false,survey
+England,2004,All,35 to 49,29.5,,,51.7,38.9,false,14.8,false,survey
+England,2004,All,50 to 59,23.9,,,45,56.5,false,16.5,false,survey
+England,2004,All,60 and over,13.8,,,47.9,73.6,false,13.4,false,survey
+England,2004,Men,16 and over,26.3,,,45.6,51.6,false,14.1,false,survey
+England,2004,Men,16 to 24,31.3,,,62.1,17.3,false,10.8,false,survey
+England,2004,Men,25 to 34,33.6,,,50.7,31.9,false,12.2,false,survey
+England,2004,Men,35 to 49,31,,,48.8,39.4,false,15.3,false,survey
+England,2004,Men,50 to 59,25.2,,,39.8,58.2,false,17.4,false,survey
+England,2004,Men,60 and over,14.5,,,34.1,78,false,13.9,false,survey
+England,2004,Women,16 and over,23.3,,,56.7,46.3,false,13.2,false,survey
+England,2004,Women,16 to 24,28.3,,,64.8,19.6,false,10.9,false,survey
+England,2004,Women,25 to 34,28.3,,,57.2,33.9,false,11.2,false,survey
+England,2004,Women,35 to 49,28.1,,,54.3,38.5,false,14.3,false,survey
+England,2004,Women,50 to 59,22.7,,,50,54.5,false,15.6,false,survey
+England,2004,Women,60 and over,13.2,,,59.1,67.7,false,13,false,survey
+England,2005,All,16 and over,23.7,,,52.6,50,false,13.4,false,survey
+England,2005,All,16 to 24,28.8,,,65,17.8,false,11,false,survey
+England,2005,All,25 to 34,31.1,,,54.3,31.9,false,11.8,false,survey
+England,2005,All,35 to 49,26.9,,,54.6,40.7,false,14.5,false,survey
+England,2005,All,50 to 59,23.9,,,46.3,55.5,false,15.4,false,survey
+England,2005,All,60 and over,13.3,,,47.7,74.6,false,13.7,false,survey
+England,2005,Men,16 and over,25,,,47.6,52.2,false,14,false,survey
+England,2005,Men,16 to 24,29.2,,,65.9,14.4,false,11.4,false,survey
+England,2005,Men,25 to 34,33.3,,,52.6,29.7,false,12.3,false,survey
+England,2005,Men,35 to 49,28.9,,,52,39.8,false,15,false,survey
+England,2005,Men,50 to 59,24.6,,,40.7,58.4,false,16.1,false,survey
+England,2005,Men,60 and over,13.9,,,35.1,78.6,false,14.6,false,survey
+England,2005,Women,16 and over,22.5,,,57.1,47.6,false,12.8,false,survey
+England,2005,Women,16 to 24,28.4,,,64.1,20.8,false,10.7,false,survey
+England,2005,Women,25 to 34,29.1,,,55.9,34,false,11.1,false,survey
+England,2005,Women,35 to 49,25.2,,,56.8,41.7,false,13.9,false,survey
+England,2005,Women,50 to 59,23.2,,,51.5,52.2,false,14.6,false,survey
+England,2005,Women,60 and over,12.8,,,58.2,69.4,false,12.8,false,survey
+England,2006,All,16 and over,21.8,,,54.2,52.3,false,13.5,false,survey
+England,2006,All,16 to 24,26.3,,,66.6,21.2,false,10.8,false,survey
+England,2006,All,25 to 34,29.6,,,53.7,36.2,false,11.8,false,survey
+England,2006,All,35 to 49,24.9,,,56.1,43.4,false,14.5,false,survey
+England,2006,All,50 to 59,22,,,49.6,56.3,false,15,false,survey
+England,2006,All,60 and over,11.8,,,49.7,76.5,false,15.2,false,survey
+England,2006,Men,16 and over,23.3,,,49.2,54.1,false,14.6,false,survey
+England,2006,Men,16 to 24,27.7,,,65.6,19.6,false,11.5,false,survey
+England,2006,Men,25 to 34,33.6,,,50.3,32.4,false,12.2,false,survey
+England,2006,Men,35 to 49,26.1,,,53,44.4,false,15.7,false,survey
+England,2006,Men,50 to 59,22.9,,,45.7,57.9,false,15.7,false,survey
+England,2006,Men,60 and over,12.2,,,38.5,80.2,false,18,false,survey
+England,2006,Women,16 and over,20.5,,,58.7,50.3,false,12.5,false,survey
+England,2006,Women,16 to 24,25.2,,,67.4,22.7,false,10.1,false,survey
+England,2006,Women,25 to 34,26,,,56.6,40.1,false,11.4,false,survey
+England,2006,Women,35 to 49,23.8,,,58.7,42.3,false,13.4,false,survey
+England,2006,Women,50 to 59,21.2,,,53.3,54.5,false,14.3,false,survey
+England,2006,Women,60 and over,11.5,,,58.9,72,false,12.8,false,survey
+England,2007,All,16 and over,20.5,,,54.5,54.9,false,13.1,false,survey
+England,2007,All,16 to 24,27.2,,,67.1,17.5,false,10.6,false,survey
+England,2007,All,25 to 34,25.9,,,56.4,40.5,false,11.2,false,survey
+England,2007,All,35 to 49,23.2,,,55.6,47.8,false,14.1,false,survey
+England,2007,All,50 to 59,20.8,,,49.4,58.9,false,14.8,false,survey
+England,2007,All,60 and over,11.7,,,49.6,76.7,false,13.9,false,survey
+England,2007,Men,16 and over,22,,,49.4,56.5,false,13.9,false,survey
+England,2007,Men,16 to 24,28.2,,,67.6,13,false,11.1,false,survey
+England,2007,Men,25 to 34,28.9,,,52.9,38.6,false,11.8,false,survey
+England,2007,Men,35 to 49,24.6,,,52.9,47.6,false,15.1,false,survey
+England,2007,Men,50 to 59,21.9,,,43.6,61.1,false,15.3,false,survey
+England,2007,Men,60 and over,12.3,,,38.3,80.1,false,15.4,false,survey
+England,2007,Women,16 and over,19.2,,,58.9,53.2,false,12.3,false,survey
+England,2007,Women,16 to 24,26.2,,,66.6,21.7,false,10,false,survey
+England,2007,Women,25 to 34,23.2,,,59.5,42.6,false,10.6,false,survey
+England,2007,Women,35 to 49,21.9,,,57.9,48,false,13.1,false,survey
+England,2007,Women,50 to 59,19.8,,,54.7,56.3,false,14.3,false,survey
+England,2007,Women,60 and over,11.3,,,58.9,72.6,false,12.6,false,survey
+England,2008,All,16 and over,20.8,,,53.2,55.4,false,13.1,false,survey
+England,2008,All,16 to 24,27.7,,,65.3,19.9,false,10.7,false,survey
+England,2008,All,25 to 34,27,,,54.6,40.4,false,11,false,survey
+England,2008,All,35 to 49,23.3,,,54,49.1,false,14.3,false,survey
+England,2008,All,50 to 59,21.2,,,51,56.7,false,14.6,false,survey
+England,2008,All,60 and over,12.1,,,47.9,76.8,false,13.8,false,survey
+England,2008,Men,16 and over,21.5,,,48.2,58.4,false,13.5,false,survey
+England,2008,Men,16 to 24,24.8,,,68.8,20.4,false,10.5,false,survey
+England,2008,Men,25 to 34,29.4,,,52.9,37.5,false,11.2,false,survey
+England,2008,Men,35 to 49,24.7,,,49.3,51.2,false,14.5,false,survey
+England,2008,Men,50 to 59,22.8,,,45.7,58,false,15.2,false,survey
+England,2008,Men,60 and over,11.9,,,37.2,81,false,15.2,false,survey
+England,2008,Women,16 and over,20.3,,,57.6,52.2,false,12.7,false,survey
+England,2008,Women,16 to 24,30.3,,,62.1,19.5,false,10.8,false,survey
+England,2008,Women,25 to 34,24.9,,,56.1,43.2,false,10.8,false,survey
+England,2008,Women,35 to 49,22.2,,,58.1,47,false,14.1,false,survey
+England,2008,Women,50 to 59,19.8,,,55.9,55.1,false,14,false,survey
+England,2008,Women,60 and over,12.2,,,56.8,71.6,false,12.7,false,survey
+England,2009,All,16 and over,20.6,,,53.5,55.7,false,13.1,false,survey
+England,2009,All,16 to 24,26.2,,,67.4,19.6,false,10.3,false,survey
+England,2009,All,25 to 34,24.8,,,56.8,42.6,false,11,false,survey
+England,2009,All,35 to 49,23.9,,,53.3,48.8,false,14.2,false,survey
+England,2009,All,50 to 59,20.1,,,52.2,58,false,14.6,false,survey
+England,2009,All,60 and over,13.5,,,47.5,74.2,false,14.1,false,survey
+England,2009,Men,16 and over,21.7,,,49.1,57.3,false,13.9,false,survey
+England,2009,Men,16 to 24,24.4,,,71.9,13.2,false,9.7,false,survey
+England,2009,Men,25 to 34,26.8,,,55.5,39.7,false,11.9,false,survey
+England,2009,Men,35 to 49,26.5,,,49.4,47.6,false,15,false,survey
+England,2009,Men,50 to 59,21.1,,,47.2,60,false,15.6,false,survey
+England,2009,Men,60 and over,13.8,,,37.9,77.7,false,15.2,false,survey
+England,2009,Women,16 and over,19.6,,,57.2,54.2,false,12.4,false,survey
+England,2009,Women,16 to 24,27.8,,,63.3,24.2,false,10.8,false,survey
+England,2009,Women,25 to 34,23,,,58,45.3,false,10.1,false,survey
+England,2009,Women,35 to 49,21.7,,,56.6,50,false,13.4,false,survey
+England,2009,Women,50 to 59,19.2,,,56.8,55.7,false,13.6,false,survey
+England,2009,Women,60 and over,13.3,,,55.6,70.1,false,13.1,false,survey
+England,2010,All,16 and over,19.6,,,55.3,56.1,false,12.7,false,survey
+England,2010,All,16 to 24,23.8,,,69.9,21,false,10.1,false,survey
+England,2010,All,25 to 34,25.7,,,57.5,39.6,false,10.2,false,survey
+England,2010,All,35 to 49,22.4,,,54.2,51,false,13.5,false,survey
+England,2010,All,50 to 59,19,,,54.4,58.3,false,14.7,false,survey
+England,2010,All,60 and over,12.6,,,50.1,74.7,false,14.2,false,survey
+England,2010,Men,16 and over,20.2,,,51.2,58.5,false,13.3,false,survey
+England,2010,Men,16 to 24,23.2,,,71.3,19.2,false,10.4,false,survey
+England,2010,Men,25 to 34,26.9,,,56.2,38.4,false,10.4,false,survey
+England,2010,Men,35 to 49,23.9,,,51.5,50.8,false,13.9,false,survey
+England,2010,Men,50 to 59,19.5,,,50.4,60.7,false,16.3,false,survey
+England,2010,Men,60 and over,12.5,,,40.8,78.9,false,15,false,survey
+England,2010,Women,16 and over,19.1,,,59,53.5,false,12.1,false,survey
+England,2010,Women,16 to 24,24.3,,,68.6,22.5,false,10,false,survey
+England,2010,Women,25 to 34,24.5,,,58.6,40.6,false,10,false,survey
+England,2010,Women,35 to 49,21.1,,,56.6,51.2,false,13,false,survey
+England,2010,Women,50 to 59,18.6,,,58,55.8,false,13.2,false,survey
+England,2010,Women,60 and over,12.7,,,58,69.8,false,13.5,false,survey
+England,2011,All,16 and over,19.1,,,56,56.6,false,12.6,false,survey
+England,2011,All,16 to 24,25,,,69.1,19,false,10.5,false,survey
+England,2011,All,25 to 34,22.8,,,60.6,42.2,false,10.4,false,survey
+England,2011,All,35 to 49,22.6,,,54.7,50.1,false,13.3,false,survey
+England,2011,All,50 to 59,18.3,,,56.5,57.9,false,14.2,false,survey
+England,2011,All,60 and over,12.2,,,50,75.5,false,13.7,false,survey
+England,2011,Men,16 and over,20.3,,,52.3,57.4,false,12.9,false,survey
+England,2011,Men,16 to 24,25,,,69.5,18.2,false,9.9,false,survey
+England,2011,Men,25 to 34,25.8,,,59.6,36.2,false,10.6,false,survey
+England,2011,Men,35 to 49,24.2,,,52.9,48.6,false,13.4,false,survey
+England,2011,Men,50 to 59,19.4,,,53.4,58.5,false,15.1,false,survey
+England,2011,Men,60 and over,12.7,,,41.1,78.5,false,14.5,false,survey
+England,2011,Women,16 and over,18.1,,,59.3,55.7,false,12.3,false,survey
+England,2011,Women,16 to 24,25.1,,,68.8,19.7,false,11.1,false,survey
+England,2011,Women,25 to 34,20.3,,,61.4,47.4,false,10.2,false,survey
+England,2011,Women,35 to 49,21.3,,,56.2,51.5,false,13.3,false,survey
+England,2011,Women,50 to 59,17.3,,,59.5,57.4,false,13.2,false,survey
+England,2011,Women,60 and over,11.8,,,57.6,72.1,false,13,false,survey
+England,2012,All,16 and over,19.9,,,59.5,50.9,false,11.4,false,survey
+England,2012,All,16 to 24,22.2,,,73.9,14.8,false,9,false,survey
+England,2012,All,25 to 34,26.7,,,59.4,34.2,false,9.6,false,survey
+England,2012,All,35 to 49,22.4,,,59.7,44.4,false,12.1,false,survey
+England,2012,All,50 to 59,19.6,,,57.5,54,false,13.2,false,survey
+England,2012,All,60 and over,12.3,,,53.1,73.8,false,13,false,survey
+England,2012,Men,16 and over,22,,,54.9,51.1,false,11.7,false,survey
+England,2012,Men,16 to 24,22.7,,,73.8,13.4,false,9.1,false,survey
+England,2012,Men,25 to 34,31.6,,,55.2,29.5,false,9.8,false,survey
+England,2012,Men,35 to 49,24.3,,,56.7,43.8,false,12.3,false,survey
+England,2012,Men,50 to 59,21.9,,,53.3,53.2,false,13.9,false,survey
+England,2012,Men,60 and over,13,,,43.2,77.2,false,14.2,false,survey
+England,2012,Women,16 and over,17.9,,,63.8,50.6,false,10.9,false,survey
+England,2012,Women,16 to 24,21.7,,,74.1,16.4,false,8.9,false,survey
+England,2012,Women,25 to 34,21.8,,,63.6,40.2,false,9.3,false,survey
+England,2012,Women,35 to 49,20.6,,,62.5,44.9,false,11.8,false,survey
+England,2012,Women,50 to 59,17.4,,,61.4,54.9,false,12.5,false,survey
+England,2012,Women,60 and over,11.7,,,61.5,69.5,false,11.8,false,survey
+England,2013,All,16 and over,18.6,,,58.5,55.3,false,11.7,false,survey
+England,2013,All,16 to 24,22.7,,,71.8,19.6,false,10.7,false,survey
+England,2013,All,25 to 34,25,,,58.3,40,false,9.9,false,survey
+England,2013,All,35 to 49,21.3,,,57.7,49.6,false,12.2,false,survey
+England,2013,All,50 to 59,18.6,,,57,56.7,false,13.5,false,survey
+England,2013,All,60 and over,10,,,53.5,78.4,false,12.8,false,survey
+England,2013,Men,16 and over,21.1,,,53.6,54.5,false,12.6,false,survey
+England,2013,Men,16 to 24,25.6,,,71.1,11.4,false,11.8,false,survey
+England,2013,Men,25 to 34,30.6,,,52.2,36,false,10.4,false,survey
+England,2013,Men,35 to 49,23.4,,,54.1,48.9,false,13.3,false,survey
+England,2013,Men,50 to 59,19.2,,,55.4,56.8,false,15.1,false,survey
+England,2013,Men,60 and over,11.2,,,44.2,79.9,false,13.5,false,survey
+England,2013,Women,16 and over,16.2,,,63,56.3,false,10.6,false,survey
+England,2013,Women,16 to 24,19.9,,,72.4,27.9,false,9.3,false,survey
+England,2013,Women,25 to 34,19.2,,,64.7,45.6,false,9,false,survey
+England,2013,Women,35 to 49,19.3,,,61.2,50.4,false,10.9,false,survey
+England,2013,Women,50 to 59,18,,,58.5,56.6,false,11.9,false,survey
+England,2013,Women,60 and over,9,,,61.6,76.5,false,12.1,false,survey
+England,2014,All,16 and over,18.5,,,58.8,55.2,false,11.1,false,survey
+England,2014,All,16 to 24,23.3,,,70.5,21,false,9.4,false,survey
+England,2014,All,25 to 34,23.5,,,59.3,42.2,false,9.4,false,survey
+England,2014,All,35 to 49,20.7,,,57.9,50.7,false,11.3,false,survey
+England,2014,All,50 to 59,17.8,,,58.9,56.6,false,13.1,false,survey
+England,2014,All,60 and over,11.5,,,53.7,75.2,false,13.1,false,survey
+England,2014,Men,16 and over,20,,,54.5,56,false,11.9,false,survey
+England,2014,Men,16 to 24,25.1,,,69.2,18.5,false,10.1,false,survey
+England,2014,Men,25 to 34,25.6,,,56.5,41.2,false,9.8,false,survey
+England,2014,Men,35 to 49,22,,,54.7,51.4,false,11.7,false,survey
+England,2014,Men,50 to 59,18.4,,,55.7,58.5,false,14.1,false,survey
+England,2014,Men,60 and over,12.7,,,45.1,76.8,false,14.6,false,survey
+England,2014,Women,16 and over,17,,,62.9,54.2,false,10.3,false,survey
+England,2014,Women,16 to 24,21.5,,,71.8,23.7,false,8.5,false,survey
+England,2014,Women,25 to 34,21.4,,,62.2,43.4,false,8.8,false,survey
+England,2014,Women,35 to 49,19.5,,,61.1,50,false,10.8,false,survey
+England,2014,Women,50 to 59,17.3,,,62,54.6,false,12.1,false,survey
+England,2014,Women,60 and over,10.3,,,61.3,73.3,false,11.4,false,survey
+England,2015,All,16 and over,17.9,16.7,19,59,56.4,false,11,false,survey
+England,2015,All,16 to 24,24.1,19.8,28.4,69.1,21.9,false,9.2,false,survey
+England,2015,All,25 to 34,24.3,21.2,27.3,60.9,37.9,false,9.8,false,survey
+England,2015,All,35 to 49,20.1,17.9,22.2,58.6,51.6,false,11.3,false,survey
+England,2015,All,50 to 59,16.1,13.7,18.5,58.5,61.2,false,13.5,false,survey
+England,2015,All,60 and over,10.1,8.8,11.4,53.7,78.2,false,12.4,false,survey
+England,2015,Men,16 and over,19.4,17.7,21.1,56.4,55.5,false,11.2,false,survey
+England,2015,Men,16 to 24,24.2,18.2,30.3,68.7,22.6,false,8.6,false,survey
+England,2015,Men,25 to 34,26.2,21.3,31.1,59.8,35,false,10.1,false,survey
+England,2015,Men,35 to 49,22.3,19,25.6,59.1,45.5,false,11.3,false,survey
+England,2015,Men,50 to 59,17.1,13.6,20.5,56.1,61.1,false,14,false,survey
+England,2015,Men,60 and over,11.3,9.3,13.3,45.5,79.3,false,13.3,false,survey
+England,2015,Women,16 and over,16.4,15,17.8,61.5,57.3,false,10.8,false,survey
+England,2015,Women,16 to 24,24,17.8,30.2,69.5,21.2,false,9.7,false,survey
+England,2015,Women,25 to 34,22.4,18.7,26,62.1,41,false,9.5,false,survey
+England,2015,Women,35 to 49,17.9,15.2,20.6,58.1,57.3,false,11.2,false,survey
+England,2015,Women,50 to 59,15.2,12.4,18.1,60.7,61.3,false,12.9,false,survey
+England,2015,Women,60 and over,9,7.4,10.6,60.9,76.9,false,11.5,false,survey
+England,2016,All,16 and over,15.8,14.7,16.9,59.5,61,false,11.3,false,survey
+England,2016,All,16 to 24,16.7,13.1,20.4,77.3,26.2,false,8.2,false,survey
+England,2016,All,25 to 34,21.8,19,24.6,59.7,45.9,false,10,false,survey
+England,2016,All,35 to 49,18.2,16.1,20.3,58,56.6,false,12,false,survey
+England,2016,All,50 to 59,14.5,12.2,16.7,60.4,63.5,false,12.5,false,survey
+England,2016,All,60 and over,10.4,9.1,11.7,51.5,78.6,false,13.1,false,survey
+England,2016,Men,16 and over,17.1,15.5,18.7,56.4,60.7,false,11.7,false,survey
+England,2016,Men,16 to 24,17.4,12.3,22.4,77.4,23.2,false,7.8,false,survey
+England,2016,Men,25 to 34,24.5,20,29,57.9,41.9,false,10,false,survey
+England,2016,Men,35 to 49,19.7,16.6,22.7,54.9,56.4,false,12.6,false,survey
+England,2016,Men,50 to 59,15.9,12.5,19.3,58.8,61.5,false,13,false,survey
+England,2016,Men,60 and over,10.8,8.8,12.7,44.6,80.6,false,14.7,false,survey
+England,2016,Women,16 and over,14.5,13.1,15.9,62.4,61.4,false,10.8,false,survey
+England,2016,Women,16 to 24,16.1,11.1,21.2,77.2,29.2,false,8.6,false,survey
+England,2016,Women,25 to 34,19.2,16,22.4,61.5,50.3,false,9.9,false,survey
+England,2016,Women,35 to 49,16.7,14,19.4,61.2,56.9,false,11.4,false,survey
+England,2016,Women,50 to 59,13.2,10.2,16.1,61.9,65.5,false,12,false,survey
+England,2016,Women,60 and over,10.1,8.3,11.8,57.5,76.3,false,11.5,false,survey
+England,2017,All,16 and over,16.4,15.2,17.7,59,59.9,false,10.7,false,survey
+England,2017,All,16 to 24,19.1,14.6,23.7,75.7,21.3,false,8.5,false,survey
+England,2017,All,25 to 34,22.6,19.3,25.8,60.4,43,false,10.4,false,survey
+England,2017,All,35 to 49,20.4,17.9,22.9,56.3,53.4,false,10.2,false,survey
+England,2017,All,50 to 59,17,14.4,19.6,59.1,58.5,false,12.2,false,survey
+England,2017,All,60 and over,8.1,6.9,9.3,53.1,82.8,false,12.8,false,survey
+England,2017,Men,16 and over,18.1,16.2,20,54.6,60,false,11.2,false,survey
+England,2017,Men,16 to 24,21.8,15.3,28.2,72.4,21.2,false,9.5,false,survey
+England,2017,Men,25 to 34,23.5,18.4,28.7,60.6,40.3,false,11.2,false,survey
+England,2017,Men,35 to 49,22.7,19,26.3,51.7,53,false,10.1,false,survey
+England,2017,Men,50 to 59,19.1,15.2,22.9,54.3,58.3,false,12.4,false,survey
+England,2017,Men,60 and over,8.5,6.7,10.3,45.4,84.4,false,14.3,false,survey
+England,2017,Women,16 and over,14.8,13.3,16.4,63.2,59.7,false,10.1,false,survey
+England,2017,Women,16 to 24,16.5,10.3,22.8,79,21.4,false,7.1,false,survey
+England,2017,Women,25 to 34,21.6,17.6,25.6,60.3,45.7,false,9.4,false,survey
+England,2017,Women,35 to 49,18.2,15,21.3,60.6,53.9,false,10.2,false,survey
+England,2017,Women,50 to 59,14.9,11.6,18.2,63.9,58.7,false,11.9,false,survey
+England,2017,Women,60 and over,7.7,6.1,9.3,59.9,80.7,false,11.4,false,survey
+England,2018,All,16 and over,16.3,14.8,17.8,57.2,62,false,9.4,false,adjusted
+England,2018,All,16 to 24,24.5,17.6,31.4,70.7,16.4,false,4.8,false,adjusted
+England,2018,All,25 to 34,20.5,16.5,24.5,63.6,43.7,false,7.9,false,adjusted
+England,2018,All,35 to 49,17.6,14.8,20.4,55.3,60.6,false,10.8,false,adjusted
+England,2018,All,50 to 59,15.3,12.7,18,52.5,67.8,false,11.3,false,adjusted
+England,2018,All,60 and over,9.5,8,11,51.5,80.5,false,12.7,false,adjusted
+England,2018,Men,16 and over,16.7,14.5,18.9,53.9,63.7,false,9.5,false,adjusted
+England,2018,Men,16 to 24,28.4,17.7,39.1,68.6,9.4,true,5.6,false,adjusted
+England,2018,Men,25 to 34,18.3,12.5,24.1,66.8,44.9,false,9.9,false,adjusted
+England,2018,Men,35 to 49,19.5,15.4,23.5,49.6,61.4,false,10.5,false,adjusted
+England,2018,Men,50 to 59,14.7,11.4,18,47.7,71.8,false,10.4,false,adjusted
+England,2018,Men,60 and over,8.7,6.6,10.9,46.1,83.8,false,13.9,false,adjusted
+England,2018,Women,16 and over,15.8,13.9,17.7,60.3,60.1,false,9,false,adjusted
+England,2018,Women,16 to 24,19.7,11.9,27.5,73.3,26.3,false,2,false,adjusted
+England,2018,Women,25 to 34,22.5,17,28,60.7,42.7,false,6.4,false,adjusted
+England,2018,Women,35 to 49,15.8,12,19.6,60.9,59.6,false,11.5,false,adjusted
+England,2018,Women,50 to 59,15.9,11.7,20.1,57.3,62.7,false,12.3,false,adjusted
+England,2018,Women,60 and over,10.1,8,12.3,56.5,76.7,false,11.7,false,adjusted
+England,2019,All,16 and over,15.5,14.3,16.7,58.4,62.8,false,10.2,false,adjusted
+England,2019,All,16 to 24,19.4,13.3,25.5,77.4,14.5,false,5.5,false,adjusted
+England,2019,All,25 to 34,22.8,17.8,27.8,62.4,39.3,false,8.3,false,adjusted
+England,2019,All,35 to 49,15.4,12.3,18.5,56.9,64.2,false,12.1,false,adjusted
+England,2019,All,50 to 59,17,13.7,20.3,54.1,63,false,11.9,false,adjusted
+England,2019,All,60 and over,9,7.8,10.1,51.3,81.5,false,13.8,false,adjusted
+England,2019,Men,16 and over,17.3,15.2,19.5,54.9,61.6,false,10.4,false,adjusted
+England,2019,Men,16 to 24,22.1,12.9,31.3,76.6,5.6,true,6.2,false,adjusted
+England,2019,Men,25 to 34,24.7,16.6,32.8,60,38.3,false,6.7,false,adjusted
+England,2019,Men,35 to 49,17.2,12.6,21.7,53.3,63.2,false,13.8,false,adjusted
+England,2019,Men,50 to 59,19.7,14.6,24.9,53.1,57.9,false,10.7,false,adjusted
+England,2019,Men,60 and over,9.5,7.5,11.4,43.5,83.2,false,15.6,false,adjusted
+England,2019,Women,16 and over,13.8,11.9,15.7,61.7,64.1,false,9.9,false,adjusted
+England,2019,Women,16 to 24,16.2,8.4,24.1,78.3,25.3,true,2.4,false,adjusted
+England,2019,Women,25 to 34,21.2,14.4,28,64.4,40.4,false,9.4,false,adjusted
+England,2019,Women,35 to 49,13.8,9.2,18.4,60.3,65.2,false,10.3,false,adjusted
+England,2019,Women,50 to 59,14,9.9,18.1,55.2,68.7,false,13,false,adjusted
+England,2019,Women,60 and over,8.6,7,10.1,57.9,79.6,false,12,false,adjusted
+England,2020,All,16 and over,14.4,13.7,15,60,64.1,false,9,false,modelled
+England,2020,All,16 to 24,15.7,13.6,17.8,79.8,22.3,false,5.3,false,modelled
+England,2020,All,25 to 34,17.5,15.8,19.2,67,47.1,false,8.6,false,modelled
+England,2020,All,35 to 49,17,15.4,18.6,58,59.4,false,9.5,false,modelled
+England,2020,All,50 to 59,15.9,14.4,17.4,55.2,64.5,false,11.6,false,modelled
+England,2020,All,60 and over,9.1,8.3,9.9,51.7,81,false,12.1,false,modelled
+England,2020,Men,16 and over,15.4,14.4,16.3,56.8,64.4,false,9.7,false,modelled
+England,2020,Men,16 to 24,16.9,13.8,20,79.1,19,false,7,false,modelled
+England,2020,Men,25 to 34,18.4,15.7,21.1,67.8,42.7,false,8.7,false,modelled
+England,2020,Men,35 to 49,18.5,16.3,20.8,54.9,58.9,false,10.3,false,modelled
+England,2020,Men,50 to 59,16.3,14.1,18.5,52.4,65.8,false,11.9,false,modelled
+England,2020,Men,60 and over,9.6,8.7,10.5,43.9,82.8,false,13.6,false,modelled
+England,2020,Women,16 and over,13.4,12.5,14.4,63,63.7,false,8.4,false,modelled
+England,2020,Women,16 to 24,14.4,11.6,17.2,80.5,26.2,false,5.1,false,modelled
+England,2020,Women,25 to 34,16.6,14.4,18.8,66.1,51.1,false,8.7,false,modelled
+England,2020,Women,35 to 49,15.5,13.2,17.9,61.1,60,false,7.6,false,modelled
+England,2020,Women,50 to 59,15.6,13.5,17.7,57.9,63,false,11.4,false,modelled
+England,2020,Women,60 and over,8.7,7.4,10,58.6,78.9,false,10.5,false,modelled
+England,2021,All,16 and over,12.6,12.3,12.9,61.9,67,false,9.5,false,modelled
+England,2021,All,16 to 24,13.2,12.4,14,82.9,22.7,false,5.3,false,modelled
+England,2021,All,25 to 34,16.8,15.9,17.6,67.5,48.4,false,8.4,false,modelled
+England,2021,All,35 to 49,14.6,14,15.2,60.2,63.3,false,9.6,false,modelled
+England,2021,All,50 to 59,14.6,13.8,15.3,56.6,66.5,false,11.8,false,modelled
+England,2021,All,60 and over,7.5,7.2,7.8,54,83.7,false,12.2,false,modelled
+England,2021,Men,16 and over,13.7,13.3,14.1,58.5,67,false,10.1,false,modelled
+England,2021,Men,16 to 24,13.7,12.5,14.9,82.8,20.5,false,6.8,false,modelled
+England,2021,Men,25 to 34,17.6,16.4,18.9,66.4,47.6,false,8.4,false,modelled
+England,2021,Men,35 to 49,16.1,15.1,17,57.9,61.9,false,9.9,false,modelled
+England,2021,Men,50 to 59,15.9,14.8,17,53.4,65.9,false,12,false,modelled
+England,2021,Men,60 and over,8.3,7.8,8.7,46,84.7,false,13.4,false,modelled
+England,2021,Women,16 and over,11.5,11.2,11.9,65.1,67,false,8.8,false,modelled
+England,2021,Women,16 to 24,12.7,11.6,13.8,83,25.2,false,4.8,false,modelled
+England,2021,Women,25 to 34,15.9,14.8,16.9,68.7,49.2,false,8.8,false,modelled
+England,2021,Women,35 to 49,13.1,12.3,14,62.5,65,false,8.3,false,modelled
+England,2021,Women,50 to 59,13.3,12.3,14.3,59.6,67.1,false,11.6,false,modelled
+England,2021,Women,60 and over,6.8,6.5,7.2,61,82.5,false,10.7,false,modelled
+England,2022,All,16 and over,11,10.6,11.4,63.6,69.8,false,10.4,false,survey
+England,2022,All,16 to 24,10.1,8.9,11.4,86,27.5,false,6.3,false,survey
+England,2022,All,25 to 34,13.5,12.4,14.7,72.7,50.4,false,9.2,false,survey
+England,2022,All,35 to 49,11.4,10.6,12.3,63.2,68.9,false,9.4,false,survey
+England,2022,All,50 to 59,14.9,13.8,16,55.5,66.5,false,11.9,false,survey
+England,2022,All,60 and over,7.7,7.3,8.1,54,83.2,false,12.8,false,survey
+England,2022,Men,16 and over,12.4,11.7,13,59.9,69.2,false,11.2,false,survey
+England,2022,Men,16 to 24,9.7,7.9,11.5,86.5,28.4,false,9.5,false,survey
+England,2022,Men,25 to 34,14.6,12.7,16.4,71.8,48.4,false,9.8,false,survey
+England,2022,Men,35 to 49,13,11.7,14.4,59.2,68,false,9.4,false,survey
+England,2022,Men,50 to 59,17.7,15.9,19.5,51.5,63.5,false,11.9,false,survey
+England,2022,Men,60 and over,8.9,8.2,9.5,46.3,83.5,false,14.2,false,survey
+England,2022,Women,16 and over,9.7,9.2,10.2,67.2,70.5,false,9.3,false,survey
+England,2022,Women,16 to 24,10.6,9,12.2,85.6,26.6,false,3.3,false,survey
+England,2022,Women,25 to 34,12.5,11,14,73.7,52.6,false,8.6,false,survey
+England,2022,Women,35 to 49,9.9,8.8,11,67,70,false,9.5,false,survey
+England,2022,Women,50 to 59,12.2,10.9,13.5,59.5,70,false,11.9,false,survey
+England,2022,Women,60 and over,6.7,6.2,7.2,60.8,82.9,false,11,false,survey
+England,2023,All,16 and over,10.5,10.1,10.9,63.8,71,false,11.1,false,survey
+England,2023,All,16 to 24,8.5,7.3,9.7,87.6,31.4,false,5.5,false,survey
+England,2023,All,25 to 34,12.7,11.4,14,71.6,55.4,false,9.7,false,survey
+England,2023,All,35 to 49,11.6,10.7,12.6,63.3,68.3,false,10.8,false,survey
+England,2023,All,50 to 59,14,12.9,15.1,55.8,68.3,false,13,false,survey
+England,2023,All,60 and over,7.6,7.2,8,54.3,83.4,false,12.8,false,survey
+England,2023,Men,16 and over,11.4,10.8,12,60.7,71,false,11.2,false,survey
+England,2023,Men,16 to 24,7.7,6.1,9.3,89,30,false,5,false,survey
+England,2023,Men,25 to 34,13.8,11.8,15.9,70.1,53.7,false,9.2,false,survey
+England,2023,Men,35 to 49,13.3,11.8,14.7,60.6,66.3,false,10.8,false,survey
+England,2023,Men,50 to 59,15.4,13.8,17.1,51.7,68.1,false,13.5,false,survey
+England,2023,Men,60 and over,8.1,7.5,8.7,47.9,84.4,false,13.7,false,survey
+England,2023,Women,16 and over,9.6,9.1,10.2,66.7,71.1,false,10.9,false,survey
+England,2023,Women,16 to 24,9.4,7.6,11.1,86.1,32.7,false,6.2,false,survey
+England,2023,Women,25 to 34,11.6,10,13.2,73,57.2,false,10.4,false,survey
+England,2023,Women,35 to 49,10.1,8.9,11.2,65.9,70.5,false,10.9,false,survey
+England,2023,Women,50 to 59,12.6,11.1,14,60,68.5,false,12.3,false,survey
+England,2023,Women,60 and over,7.1,6.5,7.7,60,82.3,false,11.9,false,survey
+England,2024,All,16 and over,9.3,8.8,9.7,64.3,74,false,10.8,false,survey
+England,2024,All,16 to 24,8.6,6.8,10.3,88.1,28.3,false,5.7,true,survey
+England,2024,All,25 to 34,9.8,8.4,11.2,75.5,60,false,6.8,false,survey
+England,2024,All,35 to 49,10.6,9.4,11.8,64.3,70.3,false,10.3,false,survey
+England,2024,All,50 to 59,12.6,11.3,14,55.3,71.7,false,14.1,false,survey
+England,2024,All,60 and over,6.7,6.2,7.1,54,85.5,false,12.8,false,survey
+England,2024,Men,16 and over,10.4,9.6,11.2,61.5,72.9,false,11.7,false,survey
+England,2024,Men,16 to 24,8.5,6,11.1,88.9,22.7,false,5.5,true,survey
+England,2024,Men,25 to 34,10.6,8.4,12.8,75.5,56.6,false,5.5,true,survey
+England,2024,Men,35 to 49,12.9,10.9,14.9,61.3,66.7,false,11.8,false,survey
+England,2024,Men,50 to 59,14.8,12.8,16.9,51.1,69.7,false,15.4,false,survey
+England,2024,Men,60 and over,7.1,6.4,7.8,48.3,86.3,false,13.6,false,survey
+England,2024,Women,16 and over,8.2,7.6,8.8,67,75.2,false,9.9,false,survey
+England,2024,Women,16 to 24,8.6,6.2,10.9,87.2,33,false,5.9,true,survey
+England,2024,Women,25 to 34,9,7.2,10.8,75.4,63.4,false,7.9,true,survey
+England,2024,Women,35 to 49,8.5,7.1,9.9,67,74.2,false,7.8,false,survey
+England,2024,Women,50 to 59,10.6,8.9,12.3,59.3,73.9,false,12.6,false,survey
+England,2024,Women,60 and over,6.3,5.7,6.9,59.1,84.7,false,12,false,survey
+England,2025,All,16 and over,8.6,8.1,9.1,66.7,74.1,false,9.6,false,survey
+England,2025,All,16 to 24,10.3,8.6,12,84.8,32.2,false,2.2,true,survey
+England,2025,All,25 to 34,9.2,7.8,10.6,77.2,59.9,false,6.5,false,survey
+England,2025,All,35 to 49,9.9,8.8,11.1,68.2,68.7,false,10.6,false,survey
+England,2025,All,50 to 59,9.9,8.8,11.1,58.3,76.1,false,12.1,false,survey
+England,2025,All,60 and over,6.1,5.6,6.5,56.6,86,false,12.2,false,survey
+England,2025,Men,16 and over,9.7,9,10.5,64,73,false,10.5,false,survey
+England,2025,Men,16 to 24,10,7.6,12.5,85.5,30.8,false,2.3,true,survey
+England,2025,Men,25 to 34,11.1,8.8,13.4,75.8,54.3,false,7.2,true,survey
+England,2025,Men,35 to 49,11.6,9.8,13.4,66,65.8,false,11.6,false,survey
+England,2025,Men,50 to 59,11.1,9.4,12.9,55.5,75,false,13.1,false,survey
+England,2025,Men,60 and over,6.8,6.2,7.5,50.5,86.2,false,12.6,false,survey
+England,2025,Women,16 and over,7.5,6.9,8.1,69.4,75.5,false,8.6,false,survey
+England,2025,Women,16 to 24,10.5,8.2,12.8,84.2,33.5,false,2.1,true,survey
+England,2025,Women,25 to 34,7.2,5.6,8.8,78.6,66.4,false,5.8,true,survey
+England,2025,Women,35 to 49,8.3,6.9,9.7,70.4,71.9,false,9.4,false,survey
+England,2025,Women,50 to 59,8.9,7.3,10.4,61,77.3,false,10.9,false,survey
+England,2025,Women,60 and over,5.4,4.8,5.9,62.1,85.9,false,11.8,false,survey
